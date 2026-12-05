@@ -21,13 +21,14 @@ in old chests.
 
 | Act | Weight |
 | --- | --- |
-| Petrification | Very heavy |
+| Petrification, or any curse | Very heavy: one cast is enough to bring the knights. A Spike weighs most, then Scalewolf Curse and Time Reversal, then Creeping Blight and Marionette |
 | Killing a talebearer to keep it quiet | Heavy, and the knights always learn of it |
 | A talebearer ringing the village bell | More than the sighting itself |
 | Being seen drawing or casting by villagers | Moderate, once per glyph |
 | Drawing with blood ink | Light, but every stroke counts |
 
-Your debt to the Pact fades slowly with time.
+Your debt to the Pact fades slowly with time. The forbidden glyphs themselves are on
+[Forbidden](spells/forbidden.md): Petrification, and the twelve curses of *A Brimmed Cap's Notebook*.
 
 ## Petrification
 
@@ -90,7 +91,8 @@ Once your debt is great enough there is no warning but a low bell and a feeling 
 now and then, the order notices, and Knights Moralis step out of the air around you.
 
 - The heavier the debt, the more knights come: two, three past twice the mark, four past three times. Each is sized
-  to the witch it is sent for: weaker against a beginner in leather, a wall against full netherite.
+  to the witch it is sent for: weaker against a beginner in leather, a wall against full netherite. The deeper the
+  debt, the better armed they come, up to a fifth more.
 - Running does not help. Leave the knights behind for about half a minute (outrun, hidden, or in country they cannot
   reach) and others are sent from where you are now.
 - Hiding does not help either. Knights fly on sylph shoes, so a witch on a pillar or across a drop is reached through
@@ -108,7 +110,7 @@ now and then, the order notices, and Knights Moralis step out of the air around 
 
 <div class="card mini-row"><img src="../assets/screens/memory_seal.png" alt="The knights' black oval seal" style="width:auto;height:7rem;flex:none"><div><p>The knight holds its black oval seal before your eyes, the white glyph on it lights, and your memory is rubbed out. Anyone watching sees the seal held to your face.</p></div></div>
 
-- Every forbidden glyph you carry is wiped.
+- Every forbidden glyph you carry is wiped, and a Skin Glyph is taken off your arm.
 - The hunt and the whole debt are over, and the witnesses nearby forget what they saw.
 - For three hours of your own time online, a forbidden glyph you complete does not cast: it rubs itself out and leaves
   only a small flower where it was. Ordinary magic works as ever.

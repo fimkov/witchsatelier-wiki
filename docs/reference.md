@@ -2,7 +2,7 @@
 
 A glyph is a ring with a **sigil** in its middle and **signs** around it. The sigil is the element; the signs say what it does. A sign drawn the other way round (pointing in instead of out) does the opposite. Big signs make a spell stronger and small ones weaker, and a sign drawn longer on one side pulls the spell that way. A second sigil drawn among the signs mixes its element in: see [Mixed sigils](glyphs.md#mixed-sigils).
 
-The symbols are drawn as the old books draw them, and as shown here. Small signs (Column, Levitation, Direction) are drawn smaller than the others. Older drawings of the symbols still read, and anything already drawn keeps its meaning; only the old Airy Forms, too close to Wind, is no longer accepted in new drawings. Earth is told from Fire by its two dots, and Airy Forms from Wind by its four.
+The symbols are drawn as the old books draw them, and as shown here. Small signs (Column, Levitation, Direction) are drawn smaller than the others. New drawings are read only with these shapes; glyphs drawn before version 1.7.0 keep their meaning until more ink is added to them. Apple, Horse, Tread and Float have no older form and keep the one they have. Earth is told from Fire by its two dots, and Airy Forms from Wind by its four.
 
 ## Sigils
 

@@ -30,9 +30,10 @@ The symbols themselves are on [Sigils and signs](reference.md); every known glyp
 The sigils and signs are drawn as the old books draw them: see [Sigils and signs](reference.md). The small signs (Column,
 Levitation, Direction) are drawn smaller than the others, as in the books. The reader is forgiving:
 
-- New drawings may use the canon shapes or the older ones the mod used before; both read. Only the old Airy Forms,
-  too close to Wind, is no longer accepted.
-- Anything already drawn (walls, pages, plates, soles) remembers the shapes it was drawn with and keeps its meaning.
+- New drawings are read only with the canon shapes, the ones the books draw. The marks that have no canon shape
+  (Apple, Horse, Tread and Float) keep the one they have.
+- Anything drawn before version 1.7.0 (walls, pages, plates, soles) remembers the shapes it was drawn with and keeps
+  its meaning. Add more ink to it, though, and it is read again as a new drawing.
 - A small gap left by a hurried hand still closes a large ring.
 - The frame of a Window sign is never taken for an inner ring.
 - Dots tell Earth from Fire, and Airy Forms from Wind.
@@ -84,6 +85,20 @@ Some pairs make spells of their own:
 | Water | Fire | [**Rainflinger**](spells/water.md#rainflinger): rain and standing water are kept out of its reach |
 | Anything but Light | Light | [**Beast Repellent**](spells/earth.md#beast-repellent): animals and hostile creatures are driven out of its reach. Tamed animals are left alone |
 
+### Lune reactions
+
+Some pairs do more than either alone: the second element reacts with the first. A lune that reacts is used up in the
+reaction and adds no layer of its own, so Mud and Sandstorm raise no walls. *Notes on Self-Defence, Second Volume*
+draws them all.
+
+| Middle | Lunes | Spell |
+| --- | --- | --- |
+| Fire | Wind | [**Firestorm**](spells/fire.md#firestorm): with Pulls, a burning whirlwind that spins, lifts and burns |
+| Water | Wind | [**Rime**](spells/water.md#rime): freezes what it touches and lays thin ice on water |
+| Water | Earth | [**Mud**](spells/water.md#mud): the ground turns to mud that mires |
+| Earth | Wind | [**Sandstorm**](spells/earth.md#sandstorm): a cloud of grit that blinds, hides and grinds |
+| Light | Crystal | [**Prism**](spells/light.md#prism): the beam splits into three |
+
 ## Chains and triggers
 
 <div class="card-media wide"><video autoplay muted loop playsinline preload="metadata" poster="../assets/clips/chain.jpg"><source src="../assets/clips/chain.webm" type="video/webm"></video></div>
@@ -122,7 +137,9 @@ With no ink on the spot to keep it going, a spell cast this way lasts ten second
 
 Since the Pact a witch does not fight, but she may defend herself. *Notes on Self-Defence* (see [Books](books.md#notes-on-self-defence))
 gathers the glyphs for it: bolts of every element, Crystal's needles, shards and lances, the flash of Sunlit Spill, Stone Breaker, Ember Rain,
-Stifling Air and Sand Cage.
+Stifling Air and Sand Cage. Its [Second Volume](books.md#notes-on-self-defence-second-volume) adds fifteen more: rings of fire,
+waves and spikes, whips and slashes, whirlpools, updrafts, a falcon's dive, beams of light and the
+[lune reactions](#lune-reactions).
 
 - **Every hit is the caster's.** Kills are credited to the witch, and on a server with pvp off spells do not hurt or
   burn other players.
@@ -137,6 +154,14 @@ Stifling Air and Sand Cage.
   moves a little slower until it dries.
 - **Flash.** [Sunlit Spill](spells/light.md#sunlit-spill) flashes every three seconds: hostile creatures lose their target for five seconds, and other
   witches caught in it are blinded for four.
+- **Lash.** A Bend beside a Direction turns a beam of Water, Wind or Airy Forms into a lash:
+  [Water Whip](spells/water.md#water-whip) and [Gale Slash](spells/wind.md#gale-slash).
+- **Rings along the ground.** A Radial sign keeps fire gentle, but it sends water and earth running out along the
+  ground as a ring, again and again: [Rising Wave](spells/water.md#rising-wave) and [Spike Ring](spells/earth.md#spike-ring).
+- **From the hand.** Wind and its signs cast from a page work on the one creature under your aim:
+  [Grasping Wind](spells/wind.md#gathering-wind) brings it to you, [Updraft](spells/wind.md#updraft) lifts it.
+- **Turned back.** A [Crystal Ward](spells/signs-alone.md#crystal-ward) sends arrows and fireballs back faster, as
+  your own, and a [Bird of Light](spells/light.md#birds-of-light) draws nearby monsters after it.
 - Spell fire never burns dropped items.
 
 ## Windowways

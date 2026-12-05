@@ -31,6 +31,8 @@ Options, Controls, Key Binds, *Witch's Atelier*. Everything else uses the game's
 | Open a palm quire | Use it |
 | Tear a page out of a palm quire | ++t++ while it is open |
 | Put pages into a palm quire | Click paper or crumpled pages onto it in your inventory |
+| Name a palm quire page | Click the slip under the page or press ++n++; ++enter++ keeps the name, ++esc++ drops it |
+| Pick a page from a palm quire | Hold the quire and press the middle mouse button (*Palm Quire Spell Menu*, rebindable); point at a page and let go, or click it, to turn to it and close its ring. Scroll for more pages |
 | Show a book glyph for tracing | Hold the book with a pen in the other hand: the glyph shows where you look |
 | Size it / pin it | Scroll to size it, sneak to pin it, then trace over it with the pen |
 | Write in a Witch's Grimoire | Open it; click the top of the left page to name the page, write notes below |
@@ -80,4 +82,4 @@ Under Mods, *Witch's Atelier*, Config:
 | Setting | What it does |
 | --- | --- |
 | Effect Style | **Storybook** (the default): magic drawn in fine pen-and-ink lines that draw themselves. **Classic**: soft glows and vanilla particles |
-| Ink Flashes | In the Storybook style, the picture turns for an instant into a pen-and-ink drawing at big moments, such as shoes catching a fall. Turn it off if flashes bother you |
+| Ink Flashes | In the Storybook style, the picture turns for an instant into a pen-and-ink drawing at big moments, such as shoes catching a fall of 16 blocks or more. Turn it off if flashes bother you |

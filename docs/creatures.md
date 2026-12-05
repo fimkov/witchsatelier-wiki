@@ -19,10 +19,11 @@ A Brimhat draws glyphs in the air with a quick hand, every few seconds while it 
 
 **Drops**
 
-<div class="flow"><span class="step"><img class="icon" src="../assets/icons/conjuring_ink.png" alt=""><span>Conjuring Ink</span></span><span class="step"><img class="icon" src="../assets/icons/blood_ink.png" alt=""><span>Blood Ink</span></span><span class="step"><img class="icon" src="../assets/icons/torn_page.png" alt=""><span>Forbidden page</span></span><span class="step"><img class="icon" src="../assets/icons/brimhat_mask.png" alt=""><span>Mask (rare)</span></span><span class="step"><img class="icon" src="../assets/icons/brimhat_mantle.png" alt=""><span>Mantle (rarer)</span></span><span class="step"><img class="icon" src="../assets/icons/grimoire.png" alt=""><span>Black-Bound Book (rare)</span></span></div>
+<div class="flow"><span class="step"><img class="icon" src="../assets/icons/conjuring_ink.png" alt=""><span>Conjuring Ink</span></span><span class="step"><img class="icon" src="../assets/icons/blood_ink.png" alt=""><span>Blood Ink</span></span><span class="step"><img class="icon" src="../assets/icons/torn_page.png" alt=""><span>Forbidden page</span></span><span class="step"><img class="icon" src="../assets/icons/brimhat_mask.png" alt=""><span>Mask (rare)</span></span><span class="step"><img class="icon" src="../assets/icons/brimhat_mantle.png" alt=""><span>Mantle (rarer)</span></span><span class="step"><img class="icon" src="../assets/icons/grimoire.png" alt=""><span>Black-Bound Book (rare)</span></span><span class="step"><img class="icon" src="../assets/icons/grimoire.png" alt=""><span>Brimmed Cap&#x27;s Notebook (rare)</span></span></div>
 
-The forbidden page carries the [Petrification](spells/forbidden.md) glyph, its ring left open. The
-[Black-Bound Book](books.md#the-black-bound-book) is the forbidden book itself. Brimhats leave
+The forbidden page carries one [forbidden glyph](spells/forbidden.md), Petrification or a curse, its ring left open. The
+[Black-Bound Book](books.md#the-black-bound-book) is the forbidden book itself, and
+[A Brimmed Cap's Notebook](books.md#a-brimmed-caps-notebook) (2% when a player kills one) holds the twelve curses. Brimhats leave
 anyone wearing a Brimhat mask alone. The Knights Moralis hunt Brimhats on sight.
 
 ## Knight Moralis
@@ -38,7 +39,7 @@ anyone wearing a Brimhat mask alone. The Knights Moralis hunt Brimhats on sight.
 | Behaviour | Neutral unless you have broken the Pact, wear a Brimhat mask or strike it first. Hostile to Brimhats |
 
 Each knight is fitted to the witch it is sent for: the low numbers against a beginner, the high ones against full
-netherite and a strong weapon. A knight first pins its target with a ring of binding light, then closes in with the
+netherite and a strong weapon, and a little stronger still the deeper the witch's debt to the Pact. A knight first pins its target with a ring of binding light, then closes in with the
 blade, and it flies on sylph shoes where it cannot walk. It never kills the witch it hunts: bound and worn down, she is
 put through the [rite of forgetting](pact.md#the-rite-of-forgetting). A fallen knight's binding light goes out with it. Knights step out of thin
 air near the one they are sent for, and when walking gets them no closer (water, walls, a tower of blocks) they step
