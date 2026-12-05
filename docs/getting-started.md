@@ -26,12 +26,14 @@ for these and the other tools are on [Inks and tools](inks.md#tools).
 
 Silverwood grows rarely in forests. Breaking its logs now and then drops a **Blackened Silverwood Twig**.
 In a brewing stand, a twig in a water bottle gives **Woodcruor**, and woodcruor with glowstone dust gives
-**Conjuring Ink**. Pour the bottle into your inkwell. Other inks are on [Inks and tools](inks.md).
+**Conjuring Ink**. Pour the bottle into your inkwell. The Wandering Trader sells conjuring ink too. Other inks are on
+[Inks and tools](inks.md).
 
 ## 4. Draw
 
 Hold the pen in one hand and the inkwell in the other (or use the pen on a placed inkwell to dip it). Hold Use on a
-surface and move your view: the pen follows where you look. Sneak to rub out.
+surface and move your view: the pen follows where you look. Only a [rag](inks.md#rag) rubs ink out of the world;
+on a page, drag with the right mouse button.
 
 A glyph has three parts:
 
@@ -60,7 +62,12 @@ the line goes down exactly as drawn.
 
 You do not have to draw in the middle of a fight. Draw a glyph on paper or in a **Palm Quire** with its ring left
 open. When you need it, hold the page and press ++v++: the ring closes and the spell fires from the page, where
-you look.
+you look. A pen anywhere in your inventory draws on pages and quires.
+
+A page keeps its spell going like a [Glyph Plate](inks.md#glyph-plate): it is not used up, and the spell lasts while
+you hold the page and its glyph is whole. Put it away and the spell stops; take it up again with its glyph unchanged
+and it wakes by itself. A palm quire's page works the same way while the quire is in hand, open at that page. A dropped
+page keeps its spell going where it lies. Volleys, bursts and broken stone still go off only once and spend the page.
 
 To keep the glyphs you have found, craft a [Witch's Grimoire](witch-grimoire.md): a book of your own to draw, name
 and copy glyphs in.

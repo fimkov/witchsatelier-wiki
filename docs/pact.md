@@ -89,16 +89,30 @@ see [Signs alone](spells/signs-alone.md#seal-of-obliviation).
 Once your debt is great enough there is no warning but a low bell and a feeling of being watched. From then on,
 now and then, the order notices, and Knights Moralis step out of the air around you.
 
-- The heavier the debt, the more knights come: one, two or three.
+- The heavier the debt, the more knights come: two, three past twice the mark, four past three times. Each is sized
+  to the witch it is sent for: weaker against a beginner in leather, a wall against full netherite.
 - Running does not help. Leave the knights behind for about half a minute (outrun, hidden, or in country they cannot
   reach) and others are sent from where you are now.
-- The hunt ends when the debt is paid: when the knights strike you down, or when time has forgiven you enough.
-  Dying while you are hunted clears your debt entirely, and the knights go their way.
-- **Sinsinger's Talons.** The knights would rather take a witch alive. Bound fast by their pennant's light and worn
-  down to half your health, you see the pennant turn black: the seal of obliviation on it takes hold and erases. The
-  hunt is over and most of the debt with it, and you wake where you stood, blind for a moment, slowed and dizzy, with
-  everything you carried.
+- Hiding does not help either. Knights fly on sylph shoes, so a witch on a pillar or across a drop is reached through
+  the air. A burrow does not keep them out: a knight that cannot reach you breaks a way in (never through chests and
+  other block entities, nor through very hard stone) and puts every block back when it is gone.
+- They throw the binding pennant from far off, and while its light holds you, you cannot eat or drink.
+- They do not kill the witch they hunt. Once you are bound and worn down, or a knight's blow would kill you, they take
+  you instead, and the rite of forgetting begins.
+- The hunt also ends when time has forgiven you enough. Dying while you are hunted clears your debt entirely, and
+  the knights go their way.
 - A **Brimhat Mask** fools the Brimhats, and the knights too, into thinking you are one: they attack masked players
   on sight.
+
+### The rite of forgetting
+
+<div class="card mini-row"><img src="../assets/screens/memory_seal.png" alt="The knights' black oval seal" style="width:auto;height:7rem;flex:none"><div><p>The knight holds its black oval seal before your eyes, the white glyph on it lights, and your memory is rubbed out. Anyone watching sees the seal held to your face.</p></div></div>
+
+- Every forbidden glyph you carry is wiped.
+- The hunt and the whole debt are over, and the witnesses nearby forget what they saw.
+- For three hours of your own time online, a forbidden glyph you complete does not cast: it rubs itself out and leaves
+  only a small flower where it was. Ordinary magic works as ever.
+
+**Sinsinger's Talons**, the black pennant the knights turn on a witch bound fast by its light, end the same way.
 
 Creative and spectator players are never hunted and never seen by villagers.

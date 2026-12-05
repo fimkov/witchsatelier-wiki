@@ -8,10 +8,10 @@ Options, Controls, Key Binds, *Witch's Atelier*. Everything else uses the game's
 | Action | How |
 | --- | --- |
 | Draw on a surface | Hold Use with a loaded pen and move your view: the pen follows where you look |
-| Rub out | Sneak while drawing with the pen |
-| Wipe ink away | Hold Use with a rag on a surface and move your view over the lines |
+| Wipe ink away | Hold Use with a rag on a surface and move your view over the lines. Only a rag rubs ink out of the world |
 | Draw a perfect ring | Go round twice in the air without lifting the pen; the third time round lays it down (after reading *Notes on the Imagined Ring*) |
-| Draw on a page | Paper or a palm quire in the other hand, Use in the air |
+| Draw on a page | Hold paper or a palm quire with a pen anywhere in your inventory, Use in the air |
+| Rub out on a page | Drag with the right mouse button: a round brush rubs away the ink under it (pages, palm quires, plates, soles, the Drawing Sheet) |
 | Switch a sign off | Strike a straight line right through it |
 
 ## Ink
@@ -26,7 +26,8 @@ Options, Controls, Key Binds, *Witch's Atelier*. Everything else uses the game's
 
 | Action | How |
 | --- | --- |
-| Cast a prepared page | Hold the page and press ++v++: its ring closes and the spell fires where you look |
+| Cast a prepared page | Hold the page and press ++v++: its ring closes and the spell fires where you look. It keeps going while you hold it |
+| Open a far window | Hold a page with a waymarked window drawn on it a few steps before any marked window |
 | Open a palm quire | Use it |
 | Tear a page out of a palm quire | ++t++ while it is open |
 | Put pages into a palm quire | Click paper or crumpled pages onto it in your inventory |
@@ -61,3 +62,22 @@ Options, Controls, Key Binds, *Witch's Atelier*. Everything else uses the game's
 | Keep a Tread for yourself | Close it while you stand in it: only you can press it from then on |
 | Cast a glyph from afar | Shoot a glyph arrow from a bow or crossbow |
 | Cast a glyph from a dispenser | Put paper or a torn page with a glyph in it, or glyph arrows, and power it |
+
+## Plates, sheets and presses
+
+| Action | How |
+| --- | --- |
+| Draw on a Glyph Plate | Use it with a pen anywhere in your inventory |
+| Fix a plate | Place it on any side of a block; use it with an empty hand to switch it off and on |
+| Draw on a Drawing Sheet | Lay it on a desk or table and use it; sneak and use with an empty hand to pick it up |
+| Copy from a Drawing Sheet | Use a blank page, torn page, Glyph Plate or Witch's Grimoire on it |
+| Set a Glyph Press | Use a drawn Glyph Plate on it as the template, pour ink bottles into it, give it rotation |
+
+## Settings
+
+Under Mods, *Witch's Atelier*, Config:
+
+| Setting | What it does |
+| --- | --- |
+| Effect Style | **Storybook** (the default): magic drawn in fine pen-and-ink lines that draw themselves. **Classic**: soft glows and vanilla particles |
+| Ink Flashes | In the Storybook style, the picture turns for an instant into a pen-and-ink drawing at big moments, such as shoes catching a fall. Turn it off if flashes bother you |

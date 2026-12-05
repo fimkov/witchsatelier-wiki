@@ -17,12 +17,25 @@ The symbols themselves are on [Sigils and signs](reference.md); every known glyp
 | **Wear** | A glyph works for as long as it is whole. Rain washes ordinary ink away, feet scuff it, a rag rubs it out. |
 | **Orientation** | A sign drawn the other way round does the opposite: Levitation presses down, Pull pushes, Crush mends. Columns turned inward lay the element flat along the surface instead of raising it. |
 | **Striking out** | A straight line struck right through a sign switches it off, as if it were never drawn. A page that cannot be rubbed out can still be mended this way. |
-| **Counting** | Some signs count: each Bolt is one fireball, each Bird is one bird. |
+| **Counting** | Some signs count: each Bolt is one shot, each Bird is one bird. |
+| **Volleys** | A Convergence sign beside the Bolts draws the volley together: half the shots, each half again as heavy and reaching farther. Stone Spear, Flare Shot and Hurling Gale are drawn this way. |
 | **Pictures** | A picture sign calls up the thing it shows, made of the element: a Horse over Water is a horse of water. |
 | **Sign size** | Signs drawn big beside their ring make the spell stronger, small ones weaker: up to about a third either way. |
 | **Lean** | A sign drawn longer on one side pulls the spell that way. |
 | **Mixing** | Two kinds of shaping in one ring work side by side, if each is drawn at least twice. A single stray sign does nothing. |
 | **Surface** | A glyph on a wall throws its spell sideways. Earth magic needs a surface: from a page, look at the block. |
+
+## Shapes and reading
+
+The sigils and signs are drawn as the old books draw them: see [Sigils and signs](reference.md). The small signs (Column,
+Levitation, Direction) are drawn smaller than the others, as in the books. The reader is forgiving:
+
+- New drawings may use the canon shapes or the older ones the mod used before; both read. Only the old Airy Forms,
+  too close to Wind, is no longer accepted.
+- Anything already drawn (walls, pages, plates, soles) remembers the shapes it was drawn with and keeps its meaning.
+- A small gap left by a hurried hand still closes a large ring.
+- The frame of a Window sign is never taken for an inner ring.
+- Dots tell Earth from Fire, and Airy Forms from Wind.
 
 ## Regions
 
@@ -105,6 +118,27 @@ A glyph does not have to be drawn where it is cast.
 
 With no ink on the spot to keep it going, a spell cast this way lasts ten seconds at most.
 
+## Spells in a fight
+
+Since the Pact a witch does not fight, but she may defend herself. *Notes on Self-Defence* (see [Books](books.md#notes-on-self-defence))
+gathers the glyphs for it: bolts of every element, Crystal's needles, shards and lances, the flash of Sunlit Spill, Stone Breaker, Ember Rain,
+Stifling Air and Sand Cage.
+
+- **Every hit is the caster's.** Kills are credited to the witch, and on a server with pvp off spells do not hurt or
+  burn other players.
+- **Friends are spared.** Spells leave the caster, the caster's tamed animals and villagers alone, and binding spells
+  do not hold them.
+- **Volleys count.** Hits that land while a creature is still flinching add up instead of being lost, up to two and a
+  half times the first hit.
+- **Throws and lifts** respect knockback resistance, and bosses are never lifted or thrown. A creature hurled into a
+  wall is hurt by the wall.
+- **Falls.** Wind and lifts catch only the caster and their animals from a fall; enemies take their fall damage.
+- **Soaked.** Water bolts soak what they hit: its fire goes out, no spell can set it alight while it drips, and it
+  moves a little slower until it dries.
+- **Flash.** [Sunlit Spill](spells/light.md#sunlit-spill) flashes every three seconds: hostile creatures lose their target for five seconds, and other
+  witches caught in it are blinded for four.
+- Spell fire never burns dropped items.
+
 ## Windowways
 
 <div class="card-media wide"><video autoplay muted loop playsinline preload="metadata" poster="../assets/clips/windowway.jpg"><source src="../assets/clips/windowway.webm" type="video/webm"></video></div>
@@ -112,7 +146,36 @@ With no ink on the spot to keep it going, a spell cast this way lasts ten second
 Draw the Window sign alone in a ring on a wall, floor or door, then another somewhere else: they join, and you can
 step into one and out of the other. A new window joins the last of yours still waiting. Joined windows share a rim
 colour; a waiting one stays dark grey. Make the ring at least two and a half blocks across, or you will not fit. Through
-a joined window you see the other side, with Sodium, Iris and shader packs too.
+a joined window you see the other side, with Sodium, Iris and shader packs too. You can hit, break and place blocks,
+hit creatures and use blocks through an opened window, and arrows and thrown things fly through it.
+
+### Waymarks
+
+Draw signs around a Window and it bears a **mark**, the name of a place: any two signs or more, and a name of your own
+is better than one copied from a book ([Waymarks](spells/signs-alone.md#waymarks)). Which signs and how many make the
+name; where they sit and which way they face do not. Tread, Diamond, Crosshair, Weave, Collection, Float and the
+Dancing Puppet keep their own work and name nothing.
+
+| Window | What it does |
+| --- | --- |
+| **Sill** | The first window with a mark: where the mark lives |
+| **Kin** | Its witch's second window with the mark: the two open both ways, like any joined pair |
+| **Visitor** | Every other window with the mark: it opens one way, onto the Sill, once its witch has found that Sill |
+
+- **A page held up.** Draw the whole window on paper (or copy a Sill into your grimoire) and the page is its key. Hold
+  it a few steps before any marked window: the window turns, for a while, onto the Sill of the page's mark, however
+  far away and in whichever world. Whoever follows close behind you comes too.
+- Another witch's Sill answers your page, and your Visitors with its mark, only once you have stood by it a little
+  while or come out of it.
+- A Sill drawn mostly in blood ink lets no one through but its maker. A Tread in a marked window's ring keeps it shut
+  until it is stood in or powered.
+- A Sill you arrive at with no link of its own looks back the way you came for ten seconds, so you can return.
+- A window that will not turn for you shudders and dims. Wipe a Sill away and the mark moves to its witch's next
+  window that bears it, or else to the oldest one left.
+
+Game rules: `witchsatelierWindowwaysAcrossDimensions` (whether a mark can open onto a Sill in another dimension) and
+`witchsatelierWindowwayDiscovery` (whether another player's Sill answers only after you have found it). The entity tag
+`witchsatelier:windowway_blocked` keeps creatures from crossing (the Ender Dragon, the Wither and the Warden by default).
 
 ## Sylph shoes
 
@@ -122,6 +185,26 @@ Draw [Wind Underfoot](spells/wind.md#wind-underfoot) on the soles of any boots: 
 pen in the other, and the glyph shows faintly to be traced, split across both soles. While you wear them, click your
 heels (jump twice) to fly as in creative: jump to rise, sneak to sink. Click them again, or touch the ground, to land.
 Nothing flies under water, and water washes the glyph off unless its ink is waterproof.
+
+Shoes fly as fast as their witch has earned (the page *Swifter Soles* in *On Wind and Feather* tells it):
+
+| | Speed |
+| --- | --- |
+| Any shoe glyph that flies | 7.5 blocks a second |
+| A neat glyph: round ring, closed, signs of one size set evenly and drawn cleanly | up to 5 more |
+| A ring wider than plain soles hold (only on reinforced soles) | up to 3.75 more |
+| The habit of the wind | up to 3.75 more |
+
+At most 20 blocks a second; rising and sinking quicken with it. No ink, not even blood, flies faster.
+
+- **Reinforced soles.** Witch's Shoes between two feathers over three phantom membranes (see
+  [Clothing](artifacts.md#clothing)). The shoes keep their glyph, enchantments, trim, dye and name; their soles come out
+  wider and longer, room for a bigger, rounder ring. The shoes themselves add no speed.
+- **The habit of the wind.** Every block soared teaches your feet the wind, quickly at first and slowly at the end;
+  after 40 kilometres it is whole. It is kept through death and on any pair of shoes. Look over shoes that carry a
+  glyph to see how far it has come.
+- **Wear.** Soaring wears the glyph, never the shoes: over some four hours aloft its ink fades until it wears off and
+  the flight ends. Wipe the soles clean and draw it afresh.
 
 ## Ships
 
@@ -138,3 +221,10 @@ hangs still in the air.
 A glyph drawn onto a thing makes the thing do magic by itself: the only way people who are not witches can use magic
 at all. Some hold their seal for good; most wear out and need a witch to restore them with pen and ink.
 See [Artifacts](artifacts.md).
+
+## For addon makers
+
+Every time a closed glyph is read on the server, before its spell is cast, Witch's Atelier posts a `GlyphReadEvent`
+(`com.fimkov.witchsatelier.api`) on the NeoForge event bus. It carries who drew it (when known), whether it was drawn on
+a block surface or a page, the strokes as read, the ink width and which way was up, the reading itself, and the shape
+version the glyph was drawn under.

@@ -34,7 +34,7 @@ theme:
         name: Light mode
 
 extra_css:
-  - stylesheets/grimoire.css?v=4
+  - stylesheets/grimoire.css?v=5
 
 markdown_extensions:
   - admonition
@@ -59,6 +59,7 @@ nav:
       - Earth: spells/earth.md
       - Wind: spells/wind.md
       - Light: spells/light.md
+      - Crystal: spells/crystal.md
       - Signs alone: spells/signs-alone.md
       - Nested glyphs: spells/nested.md
       - Forbidden: spells/forbidden.md

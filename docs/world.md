@@ -28,6 +28,7 @@ Witch's Atelier has its own advancement tab, *Witch's Atelier*: "Every witch beg
 | **A Glyph Within a Glyph** | Cast a nested glyph. |
 | **Through the Lense** | Amplify a glyph with an Arcane Lense. |
 | **Windowway** | Step through one window and out of another. |
+| **Through a far window** | Step through a Windowway into another world, or out of one more than a thousand blocks away. |
 | **Apprentice** | Wear an apprentice's hat. |
 | **A Real Witch** | Wear the pointed hat of a full witch, and feel like one. |
 | **A Book from a Stranger** *(hidden)* | Accept a gift from the stranger in the brimmed hat. |
@@ -48,5 +49,6 @@ Witch's Atelier has its own advancement tab, *Witch's Atelier*: "Every witch beg
 | **The River Turned to Sand** *(hidden)* | Cast a mighty glyph in an ink that should never have been made. |
 | **The Bell Tolls** *(hidden)* | Hear the bell that calls the Knights Moralis to your trail. |
 | **Forgiven by Time** *(hidden)* | Stay alive until a debt that once set the Knights on you fades away. |
+| **Lamplighter** | Fix a Glyph Plate with a light glyph to a block and watch it shine. |
 | **A Ward on the Road** *(hidden)* | Ink a Beast Warding Tower that had gone dark back to life. |
 

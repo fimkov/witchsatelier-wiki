@@ -350,11 +350,12 @@
 
 /* ------------------------------------------------------------ logo */
 
-.md-header__button.md-logo img { border-radius: 4px; }
+.md-header__button.md-logo img { border-radius: 4px; image-rendering: pixelated; }
 
 .md-typeset .home-title { display: flex; align-items: center; gap: 1rem; margin: 0 0 1.2rem; }
 .md-typeset .home-title h1 { margin: 0; }
 .md-typeset .home-title img.logo {
+  image-rendering: pixelated;
   width: 4.4rem;
   height: 4.4rem;
   flex: none;
