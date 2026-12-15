@@ -1,6 +1,6 @@
 # Earth
 
-Spells of the Earth sigil. Earth magic needs a surface: when casting from a page, look at the block it should work on.
+Spells of the Earth sigil. Earth magic needs a surface: when casting from a page, look at the block it should work on. The mining glyphs have a volume of their own: see [Earthworks](../earthworks.md).
 
 ## Quickening Soil
 
@@ -28,7 +28,7 @@ Spells of the Earth sigil. Earth magic needs a surface: when casting from a page
 
 ## Beast Repellent
 
-<div class="card spell"><div class="card-media"><div class="glyph"><img src="../../assets/spells/beast_repellent.svg" alt="The Beast Repellent glyph"></div></div><div class="recipe"><span class="recipe-label">Inside</span><span class="chip"><img src="../../assets/sigils/earth.svg" alt="">Earth in its own ring</span></div><div class="recipe"><span class="recipe-label">Lunes</span><span class="chip"><img src="../../assets/sigils/light.svg" alt="">2 × Light</span></div><div class="desc"><p>Earth in a ring of its own, with Light sealed in two lunes at the rim. Light beside the middle sigil keeps beasts off: animals and monsters are driven out of the glyph&#x27;s reach and will not stay in it. The same seal sits behind the hatch of a Beast Warding Tower.</p></div><div class="found">Found in <a href="../../books/#the-patient-earth">The Patient Earth</a></div></div>
+<div class="card spell"><div class="card-media"><div class="glyph"><img src="../../assets/spells/beast_repellent.svg" alt="The Beast Repellent glyph"></div></div><div class="recipe"><span class="recipe-label">Inside</span><span class="chip"><img src="../../assets/sigils/earth.svg" alt="">Earth in its own ring</span></div><div class="recipe"><span class="recipe-label">Lunes</span><span class="chip"><img src="../../assets/sigils/light.svg" alt="">2 × Light</span></div><div class="desc"><p>Earth in a ring of its own, with Light sealed in two lunes at the rim. Light beside the middle sigil keeps beasts off: animals and monsters are driven out of the glyph&#x27;s reach and will not stay in it.</p></div><div class="found">Found in <a href="../../books/#the-patient-earth">The Patient Earth</a></div></div>
 
 ## Wall Bend
 

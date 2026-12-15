@@ -99,16 +99,21 @@ now and then, the order notices, and Knights Moralis step out of the air around 
   the air. A burrow does not keep them out: a knight that cannot reach you breaks a way in (never through chests and
   other block entities, nor through very hard stone) and puts every block back when it is gone.
 - They throw the binding pennant from far off, and while its light holds you, you cannot eat or drink.
-- They do not kill the witch they hunt. Once you are bound and worn down, or a knight's blow would kill you, they take
-  you instead, and the rite of forgetting begins.
+- They fight with spells, not blades: a knight holds a palm quire and draws attack glyphs in the air. Every knight casts Water Bolts and a gust of Hurling Gale that throws back a witch who comes too close; against a stronger witch they add the Stone Spear, and against the strongest Crystal Needles that go through. See [Creatures](creatures.md#knight-moralis).
+- They never kill. Their blows, pennants, binding light, spells and the fall after their knockback leave you at half a heart at least, and nothing they throw you into kills you either: water, lava, fire, a wall or the void within half a minute of a blow leaves you at half a heart and puts you back where the blow found you.
+- The rite of forgetting only takes a witch who is bound, by the pennant or by binding light. Until then the knights wear you down, and no blow of theirs leads to the rite.
 - The hunt also ends when time has forgiven you enough. Dying while you are hunted clears your debt entirely, and
   the knights go their way.
-- A **Brimhat Mask** fools the Brimhats, and the knights too, into thinking you are one: they attack masked players
-  on sight.
+- A **Brimhat's Hat** fools the Brimhats, and the knights too, into thinking you are one (see [Hats](hats.md#the-brimhats-hat)).
 
 ### The rite of forgetting
 
 <div class="card mini-row"><img src="../assets/screens/memory_seal.png" alt="The knights' black oval seal" style="width:auto;height:7rem;flex:none"><div><p>The knight holds its black oval seal before your eyes, the white glyph on it lights, and your memory is rubbed out. Anyone watching sees the seal held to your face.</p></div></div>
+
+The rite is a scene. The knights rise into the air with the taken witch, as high as the sky over her allows; two more of them throw their pennants round her and hold her with ribbons. The knight of the rite raises the oval seal of memory erasure before her face, its eye draws out, and threads of light run from it into her eyes.
+
+- **You watch it as a cutscene.** You cannot move or act, and the camera is the scene's. Then your sight goes out like an old television switched off, stays dark, and slowly comes back with the knights gone.
+- Witches nearby see the rite from where they stand. Nothing harms the witch or the knights while it plays, and a witch who leaves the game during it goes through the rite at once.
 
 - Every forbidden glyph you carry is wiped, and a Skin Glyph is taken off your arm.
 - The hunt and the whole debt are over, and the witnesses nearby forget what they saw.

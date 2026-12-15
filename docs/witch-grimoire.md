@@ -2,7 +2,7 @@
 
 <div class="card artifact"><div class="art-head"><img class="icon big" src="../assets/icons/witch_grimoire.png" alt=""><div class="desc"><p>A book of your own. Draw your glyphs in it with a pen, name each page and write your notes beside it. It keeps glyphs to copy and trace from; they do not cast from it.</p></div></div><div class="craft"><div class="grid" style="grid-template-columns:repeat(3,var(--slot))"><span class="slot" title="Book"><img class="icon" src="../assets/icons/minecraft/book.png" alt="Book"></span><span class="slot" title="Conjuring Ink"><img class="icon" src="../assets/icons/conjuring_ink.png" alt="Conjuring Ink"></span><span class="slot" title="Feather"><img class="icon" src="../assets/icons/minecraft/feather.png" alt="Feather"></span></div><span class="arrow">→</span><span class="slot result"><img class="icon" src="../assets/icons/witch_grimoire.png" alt=""></span></div><div class="craft-note">Crafting table, shapeless</div></div>
 
-A blank book of 16 pages. Use it to open it. Each spread is one page of yours: notes on the left, the glyph on the right.
+A blank book of 16 pages, a 3D book in the hand. Use it to open it: the book opens and shuts in your hands, in first and third person, and its ribbon is tucked behind the cover as it opens and laid back before it shuts. See [Drawing](drawing.md). Each spread is one page of yours: notes on the left, the glyph on the right.
 
 <div class="shots"><img src="../assets/screens/witch_grimoire_page.jpg" alt="An open Witch's Grimoire: a named page with notes and a glyph"><img src="../assets/screens/witch_grimoire_copied.jpg" alt="A page copied in from an old grimoire, with its name"></div>
 

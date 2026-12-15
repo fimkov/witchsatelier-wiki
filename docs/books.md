@@ -8,11 +8,12 @@ Glyphs in a book are drawn whole, in lasting ink, and do not cast from the book:
 
 | Source | What |
 | --- | --- |
-| The Stranger, first meeting | A Witch's Primer, an ink pen and conjuring ink, as a gift |
+| The Stranger, first meeting | A Witch's Primer and an ink pen with a vial of conjuring ink capped on its top, as a gift |
 | The Stranger, trades | One themed volume (12 emeralds), the Book of Contraptions (8), Notes on the Imagined Ring (16), loose pages (2 each) |
 | Stronghold libraries and library ruins | A themed volume (35%), Notes on the Imagined Ring (14%), one to three loose pages (50%), a torn forbidden page (4%), The Black-Bound Book (1%) |
 | Dungeons, mineshafts, temples, mansions, ancient cities, ruined portals, trial vaults | A themed volume (6%), Notes on the Imagined Ring (2%), one to three loose pages (22%), a torn forbidden page (8%), The Black-Bound Book (2%) |
-| Brimhats | A torn forbidden page (15%), The Black-Bound Book (3%), A Brimmed Cap's Notebook (2%, only when a player kills one) |
+| Brimhats | A torn forbidden page (15%), The Black-Bound Book (3%), A Brimmed Cap's Notebook (2%, only when a player kills one). They also drop the [Brimhat's Hat](hats.md#the-brimhats-hat) |
+| A fallen Knight Moralis | Now and then a forbidden page taken from another witch (5%) |
 
 **Loose pages** are crumpled single pages with one glyph from any book, prepared with the ring left open: hold one and press ++v++ to cast it. Library ruins also have a few glyphs left drawn on their floors.
 
@@ -64,6 +65,10 @@ Found in chests and sold by the Stranger, one at random.
 
 <div class="gallery"><a class="tile" href="../spells/fire/#firewall"><span class="glyph"><img src="../assets/spells/firewall.svg" alt=""></span><span>Firewall</span></a><a class="tile" href="../spells/fire/#firestorm"><span class="glyph"><img src="../assets/spells/firestorm.svg" alt=""></span><span>Firestorm</span></a><a class="tile" href="../spells/water/#rising-wave"><span class="glyph"><img src="../assets/spells/rising_wave.svg" alt=""></span><span>Rising Wave</span></a><a class="tile" href="../spells/water/#water-whip"><span class="glyph"><img src="../assets/spells/water_whip.svg" alt=""></span><span>Water Whip</span></a><a class="tile" href="../spells/water/#whirlpool"><span class="glyph"><img src="../assets/spells/whirlpool.svg" alt=""></span><span>Whirlpool</span></a><a class="tile" href="../spells/water/#rime"><span class="glyph"><img src="../assets/spells/rime.svg" alt=""></span><span>Rime</span></a><a class="tile" href="../spells/water/#mud"><span class="glyph"><img src="../assets/spells/mud.svg" alt=""></span><span>Mud</span></a><a class="tile" href="../spells/earth/#spike-ring"><span class="glyph"><img src="../assets/spells/spike_ring.svg" alt=""></span><span>Spike Ring</span></a><a class="tile" href="../spells/earth/#pitfall"><span class="glyph"><img src="../assets/spells/pitfall.svg" alt=""></span><span>Pitfall</span></a><a class="tile" href="../spells/earth/#sandstorm"><span class="glyph"><img src="../assets/spells/sandstorm.svg" alt=""></span><span>Sandstorm</span></a><a class="tile" href="../spells/wind/#updraft"><span class="glyph"><img src="../assets/spells/updraft.svg" alt=""></span><span>Updraft</span></a><a class="tile" href="../spells/wind/#gale-slash"><span class="glyph"><img src="../assets/spells/gale_slash.svg" alt=""></span><span>Gale Slash</span></a><a class="tile" href="../spells/wind/#stoop"><span class="glyph"><img src="../assets/spells/stoop.svg" alt=""></span><span>Stoop</span></a><a class="tile" href="../spells/light/#light-beam"><span class="glyph"><img src="../assets/spells/light_beam.svg" alt=""></span><span>Light Beam</span></a><a class="tile" href="../spells/light/#prism"><span class="glyph"><img src="../assets/spells/prism.svg" alt=""></span><span>Prism</span></a></div>
 
+### Earthworks
+
+<div class="card mini-row"><img class="icon big" src="../assets/icons/grimoire.png" alt=""><div><p>A volume of mining glyphs, every one Earth in a ring, built from the same signs and read the same way in each: more Crush signs break harder rock, each Column reaches four blocks deeper, a bigger ring opens a wider way. It teaches the Wall Breaker, Breaker's Stair, Vein Unravelling, Shoring Seal and Boulder Stretch Rope, and holds the Stone Breaker too. See <a href="../earthworks/">Earthworks</a>.</p></div></div>
+
 ### Of Uncommon Signs
 
 <div class="gallery"><a class="tile" href="../spells/signs-alone/#windowway"><span class="glyph"><img src="../assets/spells/windowway.svg" alt=""></span><span>Windowway</span></a><a class="tile" href="../spells/signs-alone/#waymarks"><span class="glyph"><img src="../assets/spells/waymark_window.svg" alt=""></span><span>Waymarks</span></a><a class="tile" href="../spells/signs-alone/#night-eye"><span class="glyph"><img src="../assets/spells/night_eye.svg" alt=""></span><span>Night Eye</span></a><a class="tile" href="../spells/signs-alone/#veil-of-unseeing"><span class="glyph"><img src="../assets/spells/veil_of_unseeing.svg" alt=""></span><span>Veil of Unseeing</span></a><a class="tile" href="../spells/signs-alone/#puppet-dance"><span class="glyph"><img src="../assets/spells/puppet_dance.svg" alt=""></span><span>Puppet Dance</span></a></div>
@@ -73,6 +78,10 @@ Found in chests and sold by the Stranger, one at random.
 ### Witch's Grimoire
 
 <div class="card mini-row"><img class="icon big" src="../assets/icons/witch_grimoire.png" alt=""><div><p>A book of your own, crafted blank: draw your glyphs in it, name each page and write notes beside it, copy glyphs into it from walls and from old grimoires, and copy the whole book for others. See <a href="../witch-grimoire/">Witch's Grimoire</a>.</p></div></div>
+
+### Old Grimoire
+
+<div class="card mini-row"><img class="icon big" src="../assets/icons/grimoire.png" alt=""><div><p>The old books found in chests: glyphs drawn long ago in lasting ink. An old grimoire is read-only: it is a book to copy from, not a page to draw on, and its glyphs will not cast from the book. Hold it with a pen in the other hand and trace them, or copy them into a <a href="../witch-grimoire/">Witch&#x27;s Grimoire</a>. It is held in a new way, as a 3D book.</p></div></div>
 
 ### Notes on the Imagined Ring
 

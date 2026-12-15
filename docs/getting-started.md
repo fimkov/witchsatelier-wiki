@@ -8,7 +8,7 @@ Every witch begins the same way: with a pen. This page takes you from nothing to
 
 You need to know what to draw, and glyphs are learned from old books. The easiest first book comes from the
 **Stranger**, a silent figure who sometimes visits villages: the first time you speak to them they give you
-*A Witch's Primer*, an ink pen and a bottle of conjuring ink. See [Creatures](creatures.md#stranger).
+*A Witch's Primer* and an ink pen with a vial of conjuring ink capped on its top (use the pen in the air to pull the ink off). See [Creatures](creatures.md#stranger). No Stranger yet? Craft a pen yourself, below.
 
 The other glyphs are spread over themed volumes found in library ruins, stronghold libraries and other old chests,
 or bought from the Stranger. Each glyph is in exactly one book: see [Books](books.md) for which.
@@ -17,7 +17,7 @@ or bought from the Stranger. Each glyph is in exactly one book: see [Books](book
 
 <div class="flow"><span class="step"><img class="icon" src="../assets/icons/ink_pen.png" alt=""><span>Ink Pen</span></span><span class="step"><img class="icon" src="../assets/icons/inkwell.png" alt=""><span>Inkwell</span></span><span class="step"><img class="icon" src="../assets/icons/palm_quire.png" alt=""><span>Palm Quire</span></span><span class="step"><img class="icon" src="../assets/icons/rag.png" alt=""><span>Rag</span></span></div>
 
-The pen is a feather, an iron nugget and a stick; the inkwell is a gold nugget over a cup of glass panes. Recipes
+The pen is a feather, an iron nugget and a stick; the inkwell is a gold nugget over a cup of glass panes. Ink will not take under water, so come up to draw: see [Drawing](drawing.md). Recipes
 for these and the other tools are on [Inks and tools](inks.md#tools).
 
 ## 3. Brew ink

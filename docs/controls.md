@@ -7,7 +7,9 @@ Options, Controls, Key Binds, *Witch's Atelier*. Everything else uses the game's
 
 | Action | How |
 | --- | --- |
-| Draw on a surface | Hold Use with a loaded pen and move your view: the pen follows where you look |
+| Draw on a surface | Hold Use with a loaded pen and move your view: the pen follows where you look. Ink will not take under water |
+| Hide the guide on shoes and artifacts | Press its button or ++h++ in the drawing screen |
+| Size the rag in a page screen | Mouse wheel while rubbing, or with ++shift++ |
 | Wipe ink away | Hold Use with a rag on a surface and move your view over the lines. Only a rag rubs ink out of the world |
 | Draw a perfect ring | Go round twice in the air without lifting the pen; the third time round lays it down (after reading *Notes on the Imagined Ring*) |
 | Draw on a page | Hold paper or a palm quire with a pen anywhere in your inventory, Use in the air |
@@ -27,6 +29,7 @@ Options, Controls, Key Binds, *Witch's Atelier*. Everything else uses the game's
 | Action | How |
 | --- | --- |
 | Cast a prepared page | Hold the page and press ++v++: its ring closes and the spell fires where you look. It keeps going while you hold it |
+| Cast a kept page again | A page whose spell goes off once (volleys, bursts, breaking stone) is kept: press ++v++ again a second later, for as long as its glyph is whole. Petrification, obliviation, curses and windows still spend their page |
 | Open a far window | Hold a page with a waymarked window drawn on it a few steps before any marked window |
 | Open a palm quire | Use it |
 | Tear a page out of a palm quire | ++t++ while it is open |
@@ -47,14 +50,14 @@ Options, Controls, Key Binds, *Witch's Atelier*. Everything else uses the game's
 | Wake a dormant artifact | Artifact in one hand, loaded pen in the other, use in the air and trace the glyph shown on it |
 | Restore a faded seal | Use an inked pen on the contraption |
 | Fly on sylph shoes | Jump twice to take off; jump to rise, sneak to sink; jump twice again or touch the ground to land |
-| Glide with a wingcloak | Leap, then spread it to glide |
-| Hide in a mirror mantle | Crouch and keep still |
+| Push on sylph shoes | Sprint: the heel seal pushes you along your look, with a wind-up. Push against your flight to brake to a soft stop. Three pushes, shown as small green marks under the crosshair, come back one by one; three quick pushes make a rush |
+| Hide in a mirror mantle | Crouch and keep still; moving, striking or being hurt breaks it |
+| Pour water with a vapor bubble | Hold Use and lift the upper saucer; look down to pour, look up to stop; let go to close them |
+| Draw on gear | Armour, a blade or a pickaxe or shovel head in one hand, a loaded pen in the other, use the pen in the air |
+| Pull the ink off a capped pen | Use the pen in the air |
 | Part water or lava | Use the Raincleaver towards it; sneak and use on the ground to plant it |
 | Follow a light tracer bangle | Hold Use |
-| Ride a sealchair | Sit in it and look where you want it to walk |
-| Bind a pair of doorknobs | Use the pair; then use each knob on a door. Sneak and use the door with an empty hand to take a knob off |
 | Seal a fragment in a guidance orb | Sneak and use the orb with the fragment in your other hand; hold Use to follow the thread; sneak and use again to shake it out |
-| Send a fluttergram | Name it on an anvil after the player, hold a book, paper or map in the other hand and use it |
 
 ## Triggers and arrows
 
@@ -77,9 +80,4 @@ Options, Controls, Key Binds, *Witch's Atelier*. Everything else uses the game's
 
 ## Settings
 
-Under Mods, *Witch's Atelier*, Config:
-
-| Setting | What it does |
-| --- | --- |
-| Effect Style | **Storybook** (the default): magic drawn in fine pen-and-ink lines that draw themselves. **Classic**: soft glows and vanilla particles |
-| Ink Flashes | In the Storybook style, the picture turns for an instant into a pen-and-ink drawing at big moments, such as shoes catching a fall of 16 blocks or more. Turn it off if flashes bother you |
+There is no Effect Style or Ink Flashes setting any more: every spell is drawn in ink, and big moments no longer turn the picture into a drawing for an instant.

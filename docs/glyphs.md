@@ -37,6 +37,10 @@ Levitation, Direction) are drawn smaller than the others, as in the books. The r
 - A small gap left by a hurried hand still closes a large ring.
 - The frame of a Window sign is never taken for an inner ring.
 - Dots tell Earth from Fire, and Airy Forms from Wind.
+- Hurried glyphs read better: a quick Crystal drawn as a lattice, rings drawn in pieces by an uneven hand, a hurried Wind without dots. Reading is about 1.6 times faster, with the same answers.
+- Signs that look the same turned end over end (Bolt, Crosshair, Eye, Bend, Diamond, Float) are never read as reversed, so a hand-drawn Bolt does not flip its spell at random.
+- A Repetition keeps its own circle and is not taken for a frame. A box round a cross reads as a Window. A strike drawn through a Column leaves the Column out. A puppet in the middle of a ring must be drawn as surely as one in the ring.
+- A ring of two kinds of signs (Dispersions between Regions) does not pull the odd ones into the more common kind, and a small smudge among full-sized signs is no sign.
 
 ## Regions
 
@@ -149,6 +153,7 @@ waves and spikes, whips and slashes, whirlpools, updrafts, a falcon's dive, beam
   half times the first hit.
 - **Throws and lifts** respect knockback resistance, and bosses are never lifted or thrown. A creature hurled into a
   wall is hurt by the wall.
+- **Damage.** Spell damage grows with power on a gentle curve: a page attack hits about as hard as a diamond sword, and the biggest floor glyphs about twice that.
 - **Falls.** Wind and lifts catch only the caster and their animals from a fall; enemies take their fall damage.
 - **Soaked.** Water bolts soak what they hit: its fire goes out, no spell can set it alight while it drips, and it
   moves a little slower until it dries.
@@ -163,6 +168,8 @@ waves and spikes, whips and slashes, whirlpools, updrafts, a falcon's dive, beam
 - **Turned back.** A [Crystal Ward](spells/signs-alone.md#crystal-ward) sends arrows and fireballs back faster, as
   your own, and a [Bird of Light](spells/light.md#birds-of-light) draws nearby monsters after it.
 - Spell fire never burns dropped items.
+- A glyph whose caster is offline or in another dimension does not hurt players with pvp off, the caster's pets or villagers, and changes no blocks.
+- [Stolen Breath](spells/forbidden.md#stolen-breath) and the [Water Cage](spells/water.md#water-cage) drown creatures over dry land, and a Whirlpool keeps taking breath from one flung above the surface; the undead, who do not breathe, are spared Stolen Breath.
 
 ## Windowways
 
@@ -198,6 +205,8 @@ Dancing Puppet keep their own work and name nothing.
 - A window that will not turn for you shudders and dims. Wipe a Sill away and the mark moves to its witch's next
   window that bears it, or else to the oldest one left.
 
+Two windows facing each other open an endless corridor: a window seen through another window's far side shows its own far side. Stepping through never blinks, because the far place is already drawn when you arrive, and sounds from the far side are heard through an open window. Mobs see players through open windows, the rag rubs out the wall of a window too, and ink behind an opened window does not show through it. A window drawn on a giant block (Twilight Forest's giant obsidian) opens across its whole ring and leaves the rest of the block alone.
+
 Game rules: `witchsatelierWindowwaysAcrossDimensions` (whether a mark can open onto a Sill in another dimension) and
 `witchsatelierWindowwayDiscovery` (whether another player's Sill answers only after you have found it). The entity tag
 `witchsatelier:windowway_blocked` keeps creatures from crossing (the Ender Dragon, the Wither and the Warden by default).
@@ -206,35 +215,43 @@ Game rules: `witchsatelierWindowwaysAcrossDimensions` (whether a mark can open o
 
 <div class="card-media wide"><video autoplay muted loop playsinline preload="metadata" poster="../assets/clips/sylph_boots.jpg"><source src="../assets/clips/sylph_boots.webm" type="video/webm"></video></div>
 
-Draw [Wind Underfoot](spells/wind.md#wind-underfoot) on the soles of any boots: hold the boots in one hand and the
-pen in the other, and the glyph shows faintly to be traced, split across both soles. While you wear them, click your
-heels (jump twice) to fly as in creative: jump to rise, sneak to sink. Click them again, or touch the ground, to land.
-Nothing flies under water, and water washes the glyph off unless its ink is waterproof.
+Any shoes fly. Draw the sylph glyph on the soles of any boots: hold the boots in one hand and the pen in the other, and the guide shows faintly to be traced (hide it with its button or ++h++ to draw a different spell on your shoes). Each sole carries **two seals**, as in the manga:
+
+- The **forefoot seal** holds you up. Alone, it lets you hover and drift slowly.
+- The **heel seal** drives you, faster the bigger it is drawn. Alone, it throws you forward in a leap.
+
+Worn shoes show their glyph, half on each sole. While you wear them, click your heels (jump twice) to fly as in creative: the heels click together on takeoff, the seals light up in flight with light running along their lines, and a flash opens large underfoot on the click. Jump to rise, sneak to sink. Click them again, or touch the ground, to land. Nothing flies under water, and water washes the glyph off unless its ink is waterproof.
+
+- **Drifting.** Flight drifts gently with no push and coasts after one. Taking off out of a fall is one steady catch and climb.
+- **Pushing.** Sprint pushes you along your look with the heel seal, with a wind-up, a green wake and a gust. Pushing against your flight brakes you to a soft stop with a puff of air. Three pushes, shown as small green marks under the crosshair, come back one by one; three quick pushes make a rush.
+- **Leaning.** At speed you lean into the wind, legs straight back and arms swept back. Braking, you lean back with the heels forward.
+- **Misfires.** A sole glyph rolls for a misfire only on its first lift after it is drawn.
 
 Shoes fly as fast as their witch has earned (the page *Swifter Soles* in *On Wind and Feather* tells it):
 
 | | Speed |
 | --- | --- |
 | Any shoe glyph that flies | 7.5 blocks a second |
-| A neat glyph: round ring, closed, signs of one size set evenly and drawn cleanly | up to 5 more |
-| A ring wider than plain soles hold (only on reinforced soles) | up to 3.75 more |
-| The habit of the wind | up to 3.75 more |
+| A neat glyph: round ring, closed, signs of one size set evenly and drawn cleanly | up to 6.25 more |
+| The habit of the wind | up to 6.25 more |
 
 At most 20 blocks a second; rising and sinking quicken with it. No ink, not even blood, flies faster.
 
-- **Reinforced soles.** Witch's Shoes between two feathers over three phantom membranes (see
-  [Clothing](artifacts.md#clothing)). The shoes keep their glyph, enchantments, trim, dye and name; their soles come out
-  wider and longer, room for a bigger, rounder ring. The shoes themselves add no speed.
 - **The habit of the wind.** Every block soared teaches your feet the wind, quickly at first and slowly at the end;
   after 40 kilometres it is whole. It is kept through death and on any pair of shoes. Look over shoes that carry a
   glyph to see how far it has come.
 - **Wear.** Soaring wears the glyph, never the shoes: over some four hours aloft its ink fades until it wears off and
   the flight ends. Wipe the soles clean and draw it afresh.
+- **The Witch's Shoes and reinforced soles are gone.** Shoes that had wider soles keep flying; their glyph is judged on the one sole shape.
+
+## Glyphs on gear and tools
+
+A glyph can be drawn on the helmet, chestplate, leggings or blade you wear and hold, and an earthwork on the head of a pickaxe or shovel. See [Glyphs on armour and weapons](gear-glyphs.md) and [Earthworks](earthworks.md).
 
 ## Ships
 
 With **Create Aeronautics** (through Sable) installed, ships feel magic like everything else. A levitation glyph
-under a ship lifts it off the ground and holds it up; reversed, it lets the ship sink gently. Wind spells push it.
+under a ship lifts it off the ground and holds it up; reversed, it lets the ship sink gently. Wind spells push it. Glyphs on a ship act where the ship is.
 
 <div class="card-media"><video autoplay muted loop playsinline preload="metadata" poster="../assets/clips/aeronautics_lift.jpg"><source src="../assets/clips/aeronautics_lift.webm" type="video/webm"></video><video autoplay muted loop playsinline preload="metadata" poster="../assets/clips/flying_ship.jpg"><source src="../assets/clips/flying_ship.webm" type="video/webm"></video></div>
 

@@ -32,13 +32,14 @@ Witch's Atelier has its own advancement tab, *Witch's Atelier*: "Every witch beg
 | **Apprentice** | Wear an apprentice's hat. |
 | **A Real Witch** | Wear the pointed hat of a full witch, and feel like one. |
 | **A Book from a Stranger** *(hidden)* | Accept a gift from the stranger in the brimmed hat. |
-| **Contraptions** | Make magic that works for anyone: a warding tower, a washing barrel or a vapor bubble. |
+| **Contraptions** | Make magic that works for anyone: a washing barrel, a vapor bubble or a snugstone. |
 | **Burned In** | Make a searneedle. |
 | **The Brimmed Hats** | Defeat a Brimhat. |
-| **Behind the Mask** | Take a Brimhat's mask. |
+| **Among Their Own** | Take a Brimhat's hat. |
+| **Under the Brim** | Say yes to a Brimhat. |
 | **The Pact Broken** *(hidden)* | Turn a living thing to stone. |
 | **Integration** *(hidden)* | Bring a statue back to life. |
-| **Order of the Pact** *(hidden)* | Meet the blade of a Knight Moralis. |
+| **Order of the Pact** *(hidden)* | Be struck by the glyph of a Knight Moralis. |
 | **The Imagined Ring** | Read how witches see a ring before they draw it. |
 | **The Passage Stars** *(hidden)* | Stand under the open sky while the Passage Stars cross down to the horizon. |
 | **Behind the Curtains** *(hidden)* | Wake a glyph with villagers close by, and let none of them see you draw it. |
@@ -50,5 +51,4 @@ Witch's Atelier has its own advancement tab, *Witch's Atelier*: "Every witch beg
 | **The Bell Tolls** *(hidden)* | Hear the bell that calls the Knights Moralis to your trail. |
 | **Forgiven by Time** *(hidden)* | Stay alive until a debt that once set the Knights on you fades away. |
 | **Lamplighter** | Fix a Glyph Plate with a light glyph to a block and watch it shine. |
-| **A Ward on the Road** *(hidden)* | Ink a Beast Warding Tower that had gone dark back to life. |
 

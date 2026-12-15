@@ -2,7 +2,9 @@
 
 ## Brimhat
 
-<div class="card mini-row"><img class="icon big" src="../assets/icons/brimhat_mask.png" alt=""><div><p>Witches of the forbidden path, faces hidden behind porcelain masks, brims pulled low. They keep their distance and never fight fair. Found in forests, and more often in swamps, mangrove swamps and dark forests.</p></div></div>
+<div class="card mini-row"><img class="icon big" src="../assets/icons/brimhat_hat.png" alt=""><div><p>Witches of the forbidden path, faces hidden behind masks, brims pulled low. They keep their distance and never fight fair. Found in forests, and more often in swamps, mangrove swamps and dark forests.</p></div></div>
+
+Each Brimhat wears one of three masks, picked when it spawns: a beast skull, a long-snouted animal mask, or a veil hanging from the brim. Each has its own hat trim, a cloak of real cloth that sways as it moves, and it moves on springs.
 
 | | |
 | --- | --- |
@@ -17,45 +19,64 @@ A Brimhat draws glyphs in the air with a quick hand, every few seconds while it 
 - **Shadow step**: it vanishes in smoke and reappears beside you, most often when you get too close.
 - **Curse**: forbidden magic drawn onto your shadow: darkness, weakness and slowness for a few seconds.
 
+### Recruitment
+
+Brimhats would rather recruit you than kill you.
+
+- Their harm never leaves you below a heart. Some seconds into a fight, once you are down to half health, a Brimhat catches you: it steps up close out of its smoke, you are held where you stand and the other Brimhats stop.
+- The world goes dark, the Brimhat alone in the light, and it asks you to join them. The scene shows the one that caught you.
+- **Say no twice** and it says you are not ready and goes back into the dark. You are free, and no Brimhat asks you again for a day.
+- **Say yes** and it puts its hat on you for good: you wear the [Brimhat's Hat](hats.md#the-brimhats-hat) with the Curse of Binding, it keeps your own hat for you in your bag, and it gives you a forbidden page and blood ink to draw it with. The advancement is *Under the Brim*.
+
+The scene ends at once, and you are free, if the Brimhat dies or is far off, or if you die, change world or leave the game.
+
 **Drops**
 
-<div class="flow"><span class="step"><img class="icon" src="../assets/icons/conjuring_ink.png" alt=""><span>Conjuring Ink</span></span><span class="step"><img class="icon" src="../assets/icons/blood_ink.png" alt=""><span>Blood Ink</span></span><span class="step"><img class="icon" src="../assets/icons/torn_page.png" alt=""><span>Forbidden page</span></span><span class="step"><img class="icon" src="../assets/icons/brimhat_mask.png" alt=""><span>Mask (rare)</span></span><span class="step"><img class="icon" src="../assets/icons/brimhat_mantle.png" alt=""><span>Mantle (rarer)</span></span><span class="step"><img class="icon" src="../assets/icons/grimoire.png" alt=""><span>Black-Bound Book (rare)</span></span><span class="step"><img class="icon" src="../assets/icons/grimoire.png" alt=""><span>Brimmed Cap&#x27;s Notebook (rare)</span></span></div>
+<div class="flow"><span class="step"><img class="icon" src="../assets/icons/conjuring_ink.png" alt=""><span>Conjuring Ink</span></span><span class="step"><img class="icon" src="../assets/icons/blood_ink.png" alt=""><span>Blood Ink</span></span><span class="step"><img class="icon" src="../assets/icons/torn_page.png" alt=""><span>Forbidden page</span></span><span class="step"><img class="icon" src="../assets/icons/brimhat_hat.png" alt=""><span>Brimhat&#x27;s Hat (rare)</span></span><span class="step"><img class="icon" src="../assets/icons/grimoire.png" alt=""><span>Black-Bound Book (rare)</span></span><span class="step"><img class="icon" src="../assets/icons/grimoire.png" alt=""><span>Brimmed Cap&#x27;s Notebook (rare)</span></span></div>
 
 The forbidden page carries one [forbidden glyph](spells/forbidden.md), Petrification or a curse, its ring left open. The
 [Black-Bound Book](books.md#the-black-bound-book) is the forbidden book itself, and
 [A Brimmed Cap's Notebook](books.md#a-brimmed-caps-notebook) (2% when a player kills one) holds the twelve curses. Brimhats leave
-anyone wearing a Brimhat mask alone. The Knights Moralis hunt Brimhats on sight.
+anyone wearing a [Brimhat's Hat](hats.md#the-brimhats-hat) alone. The Knights Moralis hunt Brimhats on sight.
 
 ## Knight Moralis
 
-<div class="card mini-row"><img class="icon big" src="../assets/icons/capture_pennant.png" alt=""><div><p>The order that enforces the Pact. Silver-white, unhurried, polite to the innocent. Each knight carries an iron sword and a silver-white capture pennant.</p></div></div>
+<div class="card mini-row"><img class="icon big" src="../assets/icons/capture_pennant.png" alt=""><div><p>The order that enforces the Pact. Silver-white, unhurried, polite to the innocent. Each knight carries a palm quire and a silver-white capture pennant, and never fights in melee.</p></div></div>
+
+The knights wear the canon uniform: a beaked helmet with wings and a red cone, a hood and long hair, a robe with a high collar, pauldrons and a cape that trails behind them as they move. They come in three dresses: squad knights, Easthies' dress and, rarely, a captain.
 
 | | |
 | --- | --- |
 | Health | 70 to 200 |
 | Armor | 8 to 20 |
-| Attack | 6 to 16 |
 | Experience | 15 to 25 |
-| Behaviour | Neutral unless you have broken the Pact, wear a Brimhat mask or strike it first. Hostile to Brimhats |
+| Behaviour | Neutral unless you have broken the Pact, wear a Brimhat's Hat or strike it first. Hostile to Brimhats |
 
 Each knight is fitted to the witch it is sent for: the low numbers against a beginner, the high ones against full
-netherite and a strong weapon, and a little stronger still the deeper the witch's debt to the Pact. A knight first pins its target with a ring of binding light, then closes in with the
-blade, and it flies on sylph shoes where it cannot walk. It never kills the witch it hunts: bound and worn down, she is
-put through the [rite of forgetting](pact.md#the-rite-of-forgetting). A fallen knight's binding light goes out with it. Knights step out of thin
-air near the one they are sent for, and when walking gets them no closer (water, walls, a tower of blocks) they step
-across. When their work is done they turn away, walk off a little and vanish in a fold of light.
+netherite and a strong weapon, and a little stronger still the deeper the witch's debt to the Pact.
 
-**Drops:** sometimes the [Capture Pennant](artifacts.md#silver-white-capture-pennant), now and then a forbidden page taken from another witch, rarely the iron sword.
+**How they fight.** A knight holds its palm quire and draws attack glyphs in the air: its hand comes up, ink traces the ring and the spell flies.
+
+- Every knight casts Water Bolts, and a gust of Hurling Gale throws back a witch who comes too close. Against a stronger witch they add the Stone Spear, and against the strongest Crystal Needles that go through.
+- What a knight casts, how many bolts and how often follow the witch's gear and her Taboo, as their health and armour do. Armour softens a knight's spells as it does a mob's arrow. Knights cast through each other's lines and never hit one another.
+- A knight pins its target with a ring of binding light, and throws the [Silver-White Capture Pennant](artifacts.md#silver-white-capture-pennant) from far off: the pennant's own long ribbon flies out to bind you. The binding light goes out with a fallen knight.
+- It flies on sylph shoes where it cannot walk, and when walking gets it no closer (water, walls, a tower of blocks) it steps across. Knights step out of thin air near the one they are sent for, and when their work is done they turn away, walk off a little and vanish in a fold of light.
+
+**They never kill.** Their blows, spells, thrown pennants, binding light and the fall after their knockback leave a witch at half a heart at least. Nothing a knight throws a witch into kills her either: water, lava, fire, a wall or the void within half a minute of its blow leaves her at half a heart and puts her back where the blow found her, with her breath. Only a witch who is bound, by the pennant or by binding light, is put through the [rite of forgetting](pact.md#the-rite-of-forgetting); until then the knights wear her down.
+
+**Drops:** the [Capture Pennant](artifacts.md#silver-white-capture-pennant) (about one in five) and now and then a forbidden page taken from another witch.
 
 How and when the knights come is on [The Pact](pact.md#the-knights-hunt).
 
 ## Stranger
 
-<div class="card mini-row"><img class="icon big" src="../assets/icons/grimoire.png" alt=""><div><p>A silent figure in a broad-brimmed hat and a long dark mantle. Very rarely, while you are in a village, the Stranger passes by and stays about a day.</p></div></div>
+<div class="card mini-row"><img class="icon big" src="../assets/icons/grimoire.png" alt=""><div><p>Iguin, as in chapter one: a tall cone with one lidless eye, sitting cross-legged in a back alley beside an open trunk of books. Very rarely, while you are in a village, the Stranger sets up its stall and stays about a day.</p></div></div>
 
-The first time you speak to them, they press a gift into your hands without a word:
+Come near and it lights the ground under your steps with sparks. The first time you speak to it, it hands you a gift without a word:
 
-<div class="flow"><span class="step"><img class="icon" src="../assets/icons/grimoire.png" alt=""><span>A Witch's Primer</span></span><span class="step"><img class="icon" src="../assets/icons/ink_pen.png" alt=""><span>Ink Pen</span></span><span class="step"><img class="icon" src="../assets/icons/conjuring_ink.png" alt=""><span>Conjuring Ink</span></span></div>
+<div class="flow"><span class="step"><img class="icon" src="../assets/icons/grimoire.png" alt=""><span>A Witch's Primer</span></span><span class="step"><img class="icon" src="../assets/icons/ink_pen.png" alt=""><span>Ink Pen, with a vial of ink capped on its top</span></span></div>
+
+**The capped pen.** The pen comes with a vial of conjuring ink capped on its top, and it draws nothing until the vial is off. Use the pen in the air to pull the ink off (a short pull, with a soft cork pop): the vial goes into your other hand if it is free, else into your inventory, else to the ground. Pour it into an [inkwell](inks.md#inkwell) to draw.
 
 The [Primer](books.md#a-witchs-primer) explains how glyphs work and holds Lantern, Birds of Light and Pillar of
 Flame, and on its last page, in blood ink, a glyph that should never have been in it. After that, the Stranger

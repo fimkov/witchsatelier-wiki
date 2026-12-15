@@ -50,6 +50,7 @@ nav:
   - Controls: controls.md
   - Books: books.md
   - Witch's Grimoire: witch-grimoire.md
+  - Drawing: drawing.md
   - How glyphs work: glyphs.md
   - Sigils and signs: reference.md
   - Spells:
@@ -64,7 +65,10 @@ nav:
       - Nested glyphs: spells/nested.md
       - Forbidden: spells/forbidden.md
   - Inks and tools: inks.md
+  - Glyphs on gear: gear-glyphs.md
+  - Earthworks: earthworks.md
   - Artifacts: artifacts.md
+  - Hats: hats.md
   - Creatures: creatures.md
   - The world: world.md
   - The Pact: pact.md
