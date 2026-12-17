@@ -167,6 +167,7 @@ waves and spikes, whips and slashes, whirlpools, updrafts, a falcon's dive, beam
   [Grasping Wind](spells/wind.md#gathering-wind) brings it to you, [Updraft](spells/wind.md#updraft) lifts it.
 - **Turned back.** A [Crystal Ward](spells/signs-alone.md#crystal-ward) sends arrows and fireballs back faster, as
   your own, and a [Bird of Light](spells/light.md#birds-of-light) draws nearby monsters after it.
+- **Rest.** Combat glyphs that last (on blocks, plates, gear and dropped pages) work for 20 seconds, then dim and rest for 40, then light again with a soft chime. Glyphs that do not fight never rest. A server can change both times, or turn resting off (`combatLimits`, `combatDurationSeconds`, `combatCooldownSeconds`).
 - Spell fire never burns dropped items.
 - A glyph whose caster is offline or in another dimension does not hurt players with pvp off, the caster's pets or villagers, and changes no blocks.
 - [Stolen Breath](spells/forbidden.md#stolen-breath) and the [Water Cage](spells/water.md#water-cage) drown creatures over dry land, and a Whirlpool keeps taking breath from one flung above the surface; the undead, who do not breathe, are spared Stolen Breath.
@@ -223,7 +224,8 @@ Any shoes fly. Draw the sylph glyph on the soles of any boots: hold the boots in
 Worn shoes show their glyph, half on each sole. While you wear them, click your heels (jump twice) to fly as in creative: the heels click together on takeoff, the seals light up in flight with light running along their lines, and a flash opens large underfoot on the click. Jump to rise, sneak to sink. Click them again, or touch the ground, to land. Nothing flies under water, and water washes the glyph off unless its ink is waterproof.
 
 - **Drifting.** Flight drifts gently with no push and coasts after one. Taking off out of a fall is one steady catch and climb.
-- **Pushing.** Sprint pushes you along your look with the heel seal, with a wind-up, a green wake and a gust. Pushing against your flight brakes you to a soft stop with a puff of air. Three pushes, shown as small green marks under the crosshair, come back one by one; three quick pushes make a rush.
+- **Pushing.** Sprint pushes you along your look with the heel seal, with a wind-up, a trail of light and a gust. After a push the shoes keep about four fifths of its speed for a second and a half before they slow. Pushing against your flight brakes you at once, with a green jet from the soles. Three pushes, shown as small green marks under the crosshair, come back one by one, and all at once when you touch the ground; three quick pushes make a rush.
+- **The cloud.** A small animated cloud rides under the soles and follows the legs.
 - **Leaning.** At speed you lean into the wind, legs straight back and arms swept back. Braking, you lean back with the heels forward.
 - **Misfires.** A sole glyph rolls for a misfire only on its first lift after it is drawn.
 

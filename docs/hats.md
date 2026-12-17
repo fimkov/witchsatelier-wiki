@@ -14,6 +14,10 @@ The Apprentice's Hat and the Witch's Hat are made after the anime: narrow cones 
 
 Worn hats move. They sway as you walk, jump and land, and lean with the wind (with Living Wind installed, with its wind).
 
+## Iguin's One-Eyed Hat
+
+The Stranger's tall one-eyed hat, to wear yourself, with its feathered cloak to match. Sneak and use either in your hand to change its palette: Festival, Ash, Wine or Teal. Recipes are on [Artifacts](artifacts.md#iguins-one-eyed-hat-and-feathered-cloak).
+
 ## The Brimhat's Hat
 
 Coco's dark witch disguise: a soft wide brim fringed with tassels and a crown that curls into a hook.

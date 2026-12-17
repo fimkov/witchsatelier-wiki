@@ -70,9 +70,11 @@ How and when the knights come is on [The Pact](pact.md#the-knights-hunt).
 
 ## Stranger
 
-<div class="card mini-row"><img class="icon big" src="../assets/icons/grimoire.png" alt=""><div><p>Iguin, as in chapter one: a tall cone with one lidless eye, sitting cross-legged in a back alley beside an open trunk of books. Very rarely, while you are in a village, the Stranger sets up its stall and stays about a day.</p></div></div>
+<div class="card mini-row"><img class="icon big" src="../assets/icons/grimoire.png" alt=""><div><p>Iguin, as in chapter one: a tall cone with one lidless eye, sitting cross-legged in a back alley beside an open trunk of books. Villages can have a narrow roofed back passage, with steps, an arch, a hanging lantern and a nook, built in each village style; from dusk to dawn the Stranger sits at the back of the nearest one. In a village without a passage it still turns up now and then, sets up its stall and stays about a day.</p></div></div>
 
-Come near and it lights the ground under your steps with sparks. The first time you speak to it, it hands you a gift without a word:
+<div class="card-media wide"><img src="../assets/screens/stranger.jpg" alt="A witch in a pointed hat standing before the Stranger in a roofed village passage"></div>
+
+Come near and it lights the ground under your steps with sparks. The first time you right-click it, the meeting plays out as in the first chapter: it looks up and calls you over, the evening turns warm and dim, and it shows you what magic can do: a small golden carriage with a winged horse forms over its hand and circles before it melts into falling light, a clear spring wells up from the stones, and the cobbles under your feet light up gold. Others nearby see the vision too. Then it holds out its gift:
 
 <div class="flow"><span class="step"><img class="icon" src="../assets/icons/grimoire.png" alt=""><span>A Witch's Primer</span></span><span class="step"><img class="icon" src="../assets/icons/ink_pen.png" alt=""><span>Ink Pen, with a vial of ink capped on its top</span></span></div>
 
