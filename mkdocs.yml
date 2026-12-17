@@ -1,8 +1,8 @@
 site_name: Witch's Atelier
 site_description: Player guide for Witch's Atelier, a Minecraft mod where spells are drawn as glyphs.
 site_url: https://fimkov.github.io/witchsatelier-wiki/
-repo_url: https://github.com/fimkov/witchsatelier-wiki
-repo_name: witchsatelier-wiki
+repo_url: https://github.com/fimkov/witchsatelier
+repo_name: fimkov/witchsatelier
 
 theme:
   name: material
