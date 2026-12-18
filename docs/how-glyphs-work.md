@@ -5,7 +5,7 @@
 >
 > *On Glyphs, the first page of A Witch's Primer*
 
-The symbols themselves are on [Sigils and signs](reference.md); every known glyph is under [Spells](spells/index.md).
+The symbols themselves are on [Sigils and signs](sigils-and-signs.md); every known glyph is under [Spells](spells/index.md).
 
 ## The rules
 
@@ -13,7 +13,7 @@ The symbols themselves are on [Sigils and signs](reference.md); every known glyp
 | --- | --- |
 | **Size** | A bigger ring is a stronger spell. |
 | **Neatness** | A neat hand makes a stronger glyph that wears more slowly. |
-| **Ink** | Some inks are stronger, last longer or resist water. See [Inks](inks.md). |
+| **Ink** | Some inks are stronger, last longer or resist water. See [Inks](inks-and-tools.md). |
 | **Wear** | A glyph works for as long as it is whole. Rain washes ordinary ink away, feet scuff it, a rag rubs it out. |
 | **Orientation** | A sign drawn the other way round does the opposite: Levitation presses down, Pull pushes, Crush mends. Columns turned inward lay the element flat along the surface instead of raising it. |
 | **Striking out** | A straight line struck right through a sign switches it off, as if it were never drawn. A page that cannot be rubbed out can still be mended this way. |
@@ -27,7 +27,7 @@ The symbols themselves are on [Sigils and signs](reference.md); every known glyp
 
 ## Shapes and reading
 
-The sigils and signs are drawn as the old books draw them: see [Sigils and signs](reference.md). The small signs (Column,
+The sigils and signs are drawn as the old books draw them: see [Sigils and signs](sigils-and-signs.md). The small signs (Column,
 Levitation, Direction) are drawn smaller than the others, as in the books. The reader is forgiving:
 
 - New drawings are read only with the canon shapes, the ones the books draw. The marks that have no canon shape
@@ -250,7 +250,7 @@ At most 20 blocks a second; rising and sinking quicken with it. No ink, not even
 
 ## Glyphs on gear and tools
 
-A glyph can be drawn on the helmet, chestplate, leggings or blade you wear and hold, and an earthwork on the head of a pickaxe or shovel. See [Glyphs on armour and weapons](gear-glyphs.md) and [Earthworks](earthworks.md).
+A glyph can be drawn on the helmet, chestplate, leggings or blade you wear and hold, and an earthwork on the head of a pickaxe or shovel. See [Glyphs on armour and weapons](glyphs-on-gear.md) and [Earthworks](earthworks.md).
 
 ## Ships
 

@@ -18,7 +18,7 @@ or bought from the Stranger. Each glyph is in exactly one book: see [Books](book
 <div class="flow"><span class="step"><img class="icon" src="../assets/icons/ink_pen.png" alt=""><span>Ink Pen</span></span><span class="step"><img class="icon" src="../assets/icons/inkwell.png" alt=""><span>Inkwell</span></span><span class="step"><img class="icon" src="../assets/icons/palm_quire.png" alt=""><span>Palm Quire</span></span><span class="step"><img class="icon" src="../assets/icons/rag.png" alt=""><span>Rag</span></span></div>
 
 The pen is a feather, an iron nugget and a stick; the inkwell is a gold nugget over a cup of glass panes. Ink will not take under water, so come up to draw: see [Drawing](drawing.md). Recipes
-for these and the other tools are on [Inks and tools](inks.md#tools).
+for these and the other tools are on [Inks and tools](inks-and-tools.md#tools).
 
 ## 3. Brew ink
 
@@ -27,12 +27,12 @@ for these and the other tools are on [Inks and tools](inks.md#tools).
 Silverwood grows rarely in forests. Breaking its logs now and then drops a **Blackened Silverwood Twig**.
 In a brewing stand, a twig in a water bottle gives **Woodcruor**, and woodcruor with glowstone dust gives
 **Conjuring Ink**. Pour the bottle into your inkwell. The Wandering Trader sells conjuring ink too. Other inks are on
-[Inks and tools](inks.md).
+[Inks and tools](inks-and-tools.md).
 
 ## 4. Draw
 
 Hold the pen in one hand and the inkwell in the other (or use the pen on a placed inkwell to dip it). Hold Use on a
-surface and move your view: the pen follows where you look. Only a [rag](inks.md#rag) rubs ink out of the world;
+surface and move your view: the pen follows where you look. Only a [rag](inks-and-tools.md#rag) rubs ink out of the world;
 on a page, drag with the right mouse button.
 
 A glyph has three parts:
@@ -64,7 +64,7 @@ You do not have to draw in the middle of a fight. Draw a glyph on paper or in a 
 open. When you need it, hold the page and press ++v++: the ring closes and the spell fires from the page, where
 you look. A pen anywhere in your inventory draws on pages and quires.
 
-A page keeps its spell going like a [Glyph Plate](inks.md#glyph-plate): it is not used up, and the spell lasts while
+A page keeps its spell going like a [Glyph Plate](inks-and-tools.md#glyph-plate): it is not used up, and the spell lasts while
 you hold the page and its glyph is whole. Put it away and the spell stops; take it up again with its glyph unchanged
 and it wakes by itself. A palm quire's page works the same way while the quire is in hand, open at that page. A dropped
 page keeps its spell going where it lies. Volleys, bursts and broken stone still go off only once and spend the page.
@@ -77,4 +77,4 @@ and copy glyphs in.
 Hold a book with a pen in the other hand and the page's glyph shows faintly where you look. Scroll to size it,
 sneak to pin it, then trace over it. A faithful copy casts as the page's glyph.
 
-Next: [How glyphs work](glyphs.md), or browse the [spells](spells/index.md).
+Next: [How glyphs work](how-glyphs-work.md), or browse the [spells](spells/index.md).

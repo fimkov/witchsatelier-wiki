@@ -32,4 +32,4 @@ A Brimhat that has caught you and been told yes puts its own hat on your head fo
 
 ## Hats and glyphs
 
-A helmet takes a glyph of its own on the forehead: see [Glyphs on armour and weapons](gear-glyphs.md).
+A helmet takes a glyph of its own on the forehead: see [Glyphs on armour and weapons](glyphs-on-gear.md).

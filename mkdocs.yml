@@ -51,8 +51,8 @@ nav:
   - Books: books.md
   - Witch's Grimoire: witch-grimoire.md
   - Drawing: drawing.md
-  - How glyphs work: glyphs.md
-  - Sigils and signs: reference.md
+  - How glyphs work: how-glyphs-work.md
+  - Sigils and signs: sigils-and-signs.md
   - Spells:
       - spells/index.md
       - Fire: spells/fire.md
@@ -64,8 +64,8 @@ nav:
       - Signs alone: spells/signs-alone.md
       - Nested glyphs: spells/nested.md
       - Forbidden: spells/forbidden.md
-  - Inks and tools: inks.md
-  - Glyphs on gear: gear-glyphs.md
+  - Inks and tools: inks-and-tools.md
+  - Glyphs on gear: glyphs-on-gear.md
   - Earthworks: earthworks.md
   - Artifacts: artifacts.md
   - Hats: hats.md

@@ -78,7 +78,7 @@ Come near and it lights the ground under your steps with sparks. The first time 
 
 <div class="flow"><span class="step"><img class="icon" src="../assets/icons/grimoire.png" alt=""><span>A Witch's Primer</span></span><span class="step"><img class="icon" src="../assets/icons/ink_pen.png" alt=""><span>Ink Pen, with a vial of ink capped on its top</span></span></div>
 
-**The capped pen.** The pen comes with a vial of conjuring ink capped on its top, and it draws nothing until the vial is off. Use the pen in the air to pull the ink off (a short pull, with a soft cork pop): the vial goes into your other hand if it is free, else into your inventory, else to the ground. Pour it into an [inkwell](inks.md#inkwell) to draw.
+**The capped pen.** The pen comes with a vial of conjuring ink capped on its top, and it draws nothing until the vial is off. Use the pen in the air to pull the ink off (a short pull, with a soft cork pop): the vial goes into your other hand if it is free, else into your inventory, else to the ground. Pour it into an [inkwell](inks-and-tools.md#inkwell) to draw.
 
 The [Primer](books.md#a-witchs-primer) explains how glyphs work and holds Lantern, Birds of Light and Pillar of
 Flame, and on its last page, in blood ink, a glyph that should never have been in it. After that, the Stranger

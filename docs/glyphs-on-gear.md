@@ -15,7 +15,7 @@ Hold the piece in one hand and a loaded pen in the other, and use the pen in the
 
 The row on a blade works as the [Raincleaver](artifacts.md#raincleaver) does: many small glyphs joined together are stronger than one big one. Each further ring linked into the chain makes the spell stronger.
 
-Boots take the flight glyph of [sylph shoes](glyphs.md#sylph-shoes) the same way.
+Boots take the flight glyph of [sylph shoes](how-glyphs-work.md#sylph-shoes) the same way.
 
 ## What a glyph does on gear
 
