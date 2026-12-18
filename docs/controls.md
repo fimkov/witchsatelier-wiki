@@ -11,7 +11,7 @@ Options, Controls, Key Binds, *Witch's Atelier*. Everything else uses the game's
 | Hide the guide on shoes and artifacts | Press its button or ++h++ in the drawing screen |
 | Set the brush width | Mouse wheel, in a drawing screen or on blocks |
 | Rub out with an empty hand | ++shift++ and the mouse wheel size the eraser |
-| Stamp a glyph (creative) | The **Glyphs** tab of a drawing screen, or ++g++ with a pen on blocks; the wheel sizes it, ++ctrl++ and the wheel turn it |
+| Stamp a glyph (creative) | The **Glyphs** tab of a drawing screen, or ++g++ with a pen on blocks; the wheel sizes it, ++ctrl++ and the wheel turn it, a wheel click leaves its ring open |
 | Wipe ink away | Hold Use with a rag on a surface and move your view over the lines. Only a rag rubs ink out of the world |
 | Draw a perfect ring | Go round twice in the air without lifting the pen; the third time round lays it down (after reading *Notes on the Imagined Ring*) |
 | Draw on a page | Hold paper or a palm quire with a pen anywhere in your inventory, Use in the air |

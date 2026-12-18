@@ -101,6 +101,8 @@ draws them all.
 | Water | Wind | [**Rime**](spells/water.md#rime): freezes what it touches and lays thin ice on water |
 | Water | Earth | [**Mud**](spells/water.md#mud): the ground turns to mud that mires |
 | Earth | Wind | [**Sandstorm**](spells/earth.md#sandstorm): a cloud of grit that blinds, hides and grinds |
+| Earth | Fire | [**Molten Ground**](spells/earth.md#molten-ground): the ground glows red hot and burns whoever stands on it |
+| Wind | Fire | [**Scorching Gale**](spells/wind.md#scorching-gale): hot wind in waves that melts ice, dries and singes |
 | Light | Crystal | [**Prism**](spells/light.md#prism): the beam splits into three |
 
 ## Chains and triggers

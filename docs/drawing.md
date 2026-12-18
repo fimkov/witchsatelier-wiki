@@ -13,7 +13,7 @@ A drawing screen shows the thing you draw on, held close in your own arms, with 
 
 ## Creative glyph stamp
 
-In creative, every drawing screen has a **Glyphs** tab listing every grimoire glyph and the forbidden library. Pick one and stamp a perfect copy: the mouse wheel sizes it and ++ctrl++ with the wheel turns it. With a pen in hand, ++g++ does the same on blocks. A bar at the bottom of the screen shows the glyph and its keys. Survival players cannot stamp.
+In creative, every drawing screen has a **Glyphs** tab listing every grimoire glyph and the forbidden library. Pick one and stamp a perfect copy: the mouse wheel sizes it and ++ctrl++ with the wheel turns it. With a pen in hand, ++g++ does the same on blocks. A wheel click (or the button beside the tab) switches between a closed glyph and one with its ring left open, for you to close yourself. A bar at the bottom of the screen shows the glyph and its keys. Survival players cannot stamp.
 
 <div class="card-media wide"><img src="../assets/screens/stamp_book.jpg" alt="The Glyphs tab beside an open book, with Pillar of Flame stamped on the page and its keys in a bar below"></div>
 
