@@ -82,4 +82,17 @@ Options, Controls, Key Binds, *Witch's Atelier*. Everything else uses the game's
 
 ## Settings
 
-There is no Effect Style or Ink Flashes setting any more: every spell is drawn in ink, and big moments no longer turn the picture into a drawing for an instant.
+Open them from the mod list: **Mods**, **Witch's Atelier**, **Config**. Every setting shows what it does when you hover over it.
+
+**Client Settings** are your own and change only how the game looks for you:
+
+| Setting | What it does |
+|---|---|
+| Hand Opacity | How solid your drawing hand looks while you draw on pages, blocks and gear, from 10 to 100 percent. The pen always stays solid. |
+| Key Hints | The key hints along the bottom of the Pen-Maker's Table and the glyph stamp. |
+| Hand-Drawn Spell Effects | Spell effects drawn as ink strokes. Off uses plain particles. |
+| Floatglow Lights the Ground | A Floatglow Lamp lights the ground under the feet of whoever it follows. |
+| Windows Within Windows | A Windowway seen through another Windowway shows its own far side. Off is faster. |
+| Far Side Particles | Particles on the far side of a Windowway. Off is faster. |
+
+**World Settings** belong to the world or server. In singleplayer you can change them here; on a server they are in `witchsatelier-server.toml` and only an operator can change them. Among them: the size of Petrification, ink wear and washing, flight speed, how high a Rising Water spout from the hand can carry you, the Pact's hunts, the Stranger's visits, combat glyphs resting, the Tidal Ring's flood and the Vapor Bubble.
