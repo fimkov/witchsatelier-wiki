@@ -10,6 +10,20 @@ For three days after, crops and berries around players ripen faster: the harvest
 
 The game rule `witchsatelierPassageStars` turns new showers off.
 
+## The Endless Labyrinth
+
+A stone city under a sky of rock, in a dimension of its own. No portal leads there.
+
+<div class="card-media wide"><img src="../assets/screens/labyrinth.jpg" alt="The roofs of a grey stone city, with giant pillars rising into the mist"></div>
+
+- **The way in.** Once you have the Stranger's book, some evening he may turn up near your home or a village, and run. Run after him.
+- **The way out.** Nobody will tell you how to leave. There is more than one way, and it need not be a fight. Something large lives there, and it notices at once whoever takes to the air.
+- **If you fall.** You come to in the city, not at home, and what you dropped waits where you fell. After three deaths a bank of mist that leads home gathers near you.
+- **Windowways** do not lead into the labyrinth or out of it.
+- What you build or store in the city is gone when the labyrinth ends.
+
+Servers can set how often the Stranger runs, how many deaths open the way home, how hard the thing in there hits and whether it breaks blocks, or turn the labyrinth off.
+
 ## Advancements
 
 Witch's Atelier has its own advancement tab, *Witch's Atelier*: "Every witch begins the same way: with a pen." Hidden ones show only once they are earned.

@@ -70,7 +70,7 @@ How and when the knights come is on [The Pact](pact.md#the-knights-hunt).
 
 ## Stranger
 
-<div class="card mini-row"><img class="icon big" src="../assets/icons/grimoire.png" alt=""><div><p>Iguin, as in chapter one: a tall cone with one lidless eye, sitting cross-legged in a back alley beside an open trunk of books. Villages can have a narrow roofed back passage, with steps, an arch, a hanging lantern and a nook, built in each village style; from dusk to dawn the Stranger sits at the back of the nearest one. In a village without a passage it still turns up now and then, sets up its stall and stays about a day.</p></div></div>
+<div class="card mini-row"><img class="icon big" src="../assets/icons/grimoire.png" alt=""><div><p>Iguin, as in chapter one: a tall cone with one lidless eye, sitting cross-legged in a back alley beside an open trunk of books. Villages can have a narrow roofed back passage, with steps, an arch, a hanging lantern and a nook, built in each village style; from dusk to dawn the Stranger sits at the back of the nearest one. It is there every night, in any village you come near.</p></div></div>
 
 <div class="card-media wide"><img src="../assets/screens/stranger.jpg" alt="A witch in a pointed hat standing before the Stranger in a roofed village passage"></div>
 
@@ -78,7 +78,7 @@ Come near and it lights the ground under your steps with sparks. The first time 
 
 <div class="flow"><span class="step"><img class="icon" src="../assets/icons/grimoire.png" alt=""><span>A Witch's Primer</span></span><span class="step"><img class="icon" src="../assets/icons/ink_pen.png" alt=""><span>Ink Pen, with a vial of ink capped on its top</span></span></div>
 
-**The capped pen.** The pen comes with a vial of conjuring ink capped on its top, and it draws nothing until the vial is off. Use the pen in the air to pull the ink off (a short pull, with a soft cork pop): the vial goes into your other hand if it is free, else into your inventory, else to the ground. Pour it into an [inkwell](inks-and-tools.md#inkwell) to draw.
+**The capped pen.** The pen comes with a vial of conjuring ink capped on its top, and it draws nothing until the vial is off. Use the pen in the air to pull it off (a short pull, with a soft pop): it goes into your other hand if it is free, else into your inventory, else to the ground. The vial is a tiny inkwell of its own: set it down or keep it on you, and dip your pen in it. It holds one bottle of ink and can be refilled.
 
 The [Primer](books.md#a-witchs-primer) explains how glyphs work and holds Lantern, Birds of Light and Pillar of
 Flame, and on its last page, in blood ink, a glyph that should never have been in it. After that, the Stranger
@@ -98,3 +98,22 @@ trades for emeralds:
 | Blackened Silverwood Twig (x4) | 2 |
 
 The **Book of Contraptions** explains the [artifacts](artifacts.md), drawing tools, linked glyphs and forbidden magic.
+
+**When it runs.** Once you have its book, the Stranger may turn up some evening near your home or a village, and run from you. Follow it, and see [The Endless Labyrinth](world.md#the-endless-labyrinth).
+
+## Brushbuddy
+
+A small animal with a tail like a brush, and it loves magic ink. It lives in windswept hills and forests, in flower and old birch forests, and now and then in meadows and cherry groves. Its coat is white, striped or black, and the young have short tails.
+
+<div class="card-media wide"><video autoplay muted loop playsinline preload="metadata" poster="../assets/clips/brushbuddy.jpg"><source src="../assets/clips/brushbuddy.webm" type="video/webm"></video></div>
+
+- **Winning it over.** Offer it magic ink, or berries and some patience.
+- **Company.** Pet it with an empty hand. Sneak and use it to make it sit.
+- **Drawing with you.** It watches you draw, dips its tail and leaves faint prints that fade. They are never ink: it spoils no glyph and uses up nothing of yours.
+- **Riding along.** Show yours a pen and it climbs onto your shoulder, or onto your witch hat. Sneak and use an empty hand on the ground to set it down.
+
+<div class="card-media wide"><img src="../assets/screens/brushbuddy_hat.jpg" alt="An apprentice in a cherry grove with a Brushbuddy on her pointed hat"></div>
+
+<div class="card-media wide"><img src="../assets/screens/brushbuddy_coats.jpg" alt="Three Brushbuddies in a birch forest: white, striped and black"></div>
+
+How often they appear is a server setting, and their prints can be turned off in your own settings.

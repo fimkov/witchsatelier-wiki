@@ -8,7 +8,7 @@ Every witch begins the same way: with a pen. This page takes you from nothing to
 
 You need to know what to draw, and glyphs are learned from old books. The easiest first book comes from the
 **Stranger**, a silent figure who sometimes visits villages: the first time you speak to them they give you
-*A Witch's Primer* and an ink pen with a vial of conjuring ink capped on its top (use the pen in the air to pull the ink off). See [Creatures](creatures.md#stranger). No Stranger yet? Craft a pen yourself, below.
+*A Witch's Primer* and an ink pen with a vial of conjuring ink capped on its top (use the pen in the air to pull it off: the vial is a tiny inkwell to dip in). See [Creatures](creatures.md#stranger). No Stranger yet? Craft a pen yourself, below.
 
 The other glyphs are spread over themed volumes found in library ruins, stronghold libraries and other old chests,
 or bought from the Stranger. Each glyph is in exactly one book: see [Books](books.md) for which.
