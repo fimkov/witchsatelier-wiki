@@ -23,7 +23,7 @@ The Stranger's tall one-eyed hat, to wear yourself, with its feathered cloak to 
 Coco's dark witch disguise: a soft wide brim fringed with tassels and a crown that curls into a hook.
 
 - **Where it comes from.** [Brimhats](creatures.md#brimhat) sometimes drop it when a player strikes one down (about one in twenty-five).
-- **What it does.** Worn, it makes Brimhats take you for one of their own, as Coco passes among them in the manga. The [Knights Moralis](creatures.md#knight-moralis) take you for one too, so neither attacks you on sight.
+- **What it does.** Worn, it makes Brimhats take you for one of their own, as Coco passes among them in the manga. The [Knights Moralis](creatures.md#knight-moralis) take you for one too, and they hunt Brimhats on sight.
 - **Advancement.** *Among Their Own*, for taking a Brimhat's hat.
 
 ### A hat set on you

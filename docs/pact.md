@@ -104,7 +104,7 @@ now and then, the order notices, and Knights Moralis step out of the air around 
 - The rite of forgetting only takes a witch who is bound, by the pennant or by binding light. Until then the knights wear you down, and no blow of theirs leads to the rite.
 - The hunt also ends when time has forgiven you enough. Dying while you are hunted clears your debt entirely, and
   the knights go their way.
-- A **Brimhat's Hat** fools the Brimhats, and the knights too, into thinking you are one (see [Hats](hats.md#the-brimhats-hat)).
+- A **Brimhat's Hat** fools the Brimhats, and the knights too, into thinking you are one: the knights hunt you while you wear it (see [Hats](hats.md#the-brimhats-hat)).
 
 ### The rite of forgetting
 
