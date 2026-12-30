@@ -273,6 +273,6 @@ See [Artifacts](artifacts.md).
 ## For addon makers
 
 Every time a closed glyph is read on the server, before its spell is cast, Witch's Atelier posts a `GlyphReadEvent`
-(`com.fimkov.witchsatelier.api`) on the NeoForge event bus. It carries who drew it (when known), whether it was drawn on
+(`com.fimkov.witchsatelier.api`) on the NeoForge event bus (there is no such event on Fabric). It carries who drew it (when known), whether it was drawn on
 a block surface or a page, the strokes as read, the ink width and which way was up, the reading itself, and the shape
 version the glyph was drawn under.

@@ -2,6 +2,10 @@
 
 Every witch begins the same way: with a pen. This page takes you from nothing to your first working glyph.
 
+The mod is for Minecraft 1.21.1 and comes in two files, one for **NeoForge** and one for **Fabric**: take the one for your
+loader, for the game and for the server alike. On Fabric it also needs [Fabric API](https://modrinth.com/mod/fabric-api),
+and with Mod Menu installed its settings open from the list of mods. Create and Create Aeronautics are supported on NeoForge.
+
 ## 1. Find a book
 
 <div class="card mini-row"><img class="icon big" src="../assets/icons/grimoire.png" alt=""><div><strong>A Witch's Primer</strong><p>How glyphs work, and three glyphs to start with: Lantern, Birds of Light and Pillar of Flame.</p></div></div>
