@@ -10,6 +10,7 @@ Glyphs in a book are drawn whole, in lasting ink, and do not cast from the book:
 | --- | --- |
 | The Stranger, first meeting | A Witch's Primer and an ink pen with a vial of conjuring ink capped on its top, as a gift |
 | The Stranger, trades | One themed volume (12 emeralds), the Book of Contraptions (8), Notes on the Imagined Ring (16), loose pages (2 each) |
+| Stationers in [Kalhn](kalhn.md#what-is-sold) | A Witch's Primer (6 emeralds) and one old book a day (14): a themed volume or the Book of Contraptions |
 | Stronghold libraries and library ruins | A themed volume (35%), Notes on the Imagined Ring (14%), one to three loose pages (50%), a torn forbidden page (4%), The Black-Bound Book (1%) |
 | Dungeons, mineshafts, temples, mansions, ancient cities, ruined portals, trial vaults | A themed volume (6%), Notes on the Imagined Ring (2%), one to three loose pages (22%), a torn forbidden page (8%), The Black-Bound Book (2%) |
 | Brimhats | A torn forbidden page (15%), The Black-Bound Book (3%), A Brimmed Cap's Notebook (2%, only when a player kills one). They also drop the [Brimhat's Hat](hats.md#the-brimhats-hat) |
@@ -27,7 +28,7 @@ Glyphs in a book are drawn whole, in lasting ink, and do not cast from the book:
 
 ## Themed volumes
 
-Found in chests and sold by the Stranger, one at random.
+Found in chests and sold by the Stranger, one at random. The stationers of [Kalhn](kalhn.md#what-is-sold) have a different one every day.
 
 ### Of Fire and Hearth
 
@@ -89,7 +90,7 @@ Found in chests and sold by the Stranger, one at random.
 
 ### Book of Contraptions
 
-<div class="card mini-row"><img class="icon big" src="../assets/icons/grimoire.png" alt=""><div><p>Text only: contraptions and the artifacts witches make for everyone else, pens and wands, linked glyphs, and forbidden magic. Sold by the Stranger. See <a href="../artifacts/">Artifacts</a>.</p></div></div>
+<div class="card mini-row"><img class="icon big" src="../assets/icons/grimoire.png" alt=""><div><p>Text only: contraptions and the artifacts witches make for everyone else, pens and wands, linked glyphs, and forbidden magic. Sold by the Stranger, and on some days by the stationers of Kalhn. See <a href="../artifacts/">Artifacts</a>.</p></div></div>
 
 ### The Black-Bound Book
 

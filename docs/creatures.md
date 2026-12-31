@@ -99,7 +99,11 @@ trades for emeralds:
 
 The **Book of Contraptions** explains the [artifacts](artifacts.md), drawing tools, linked glyphs and forbidden magic.
 
-**When it runs.** Once you have its book, the Stranger may turn up some evening near your home or a village, and run from you. Follow it, and see [The Endless Labyrinth](world.md#the-endless-labyrinth).
+**When it runs.** Once you have its book, the Stranger may stand at the corner of an alley in [Kalhn](kalhn.md#the-strangers-alley), look at you, and run. Follow it, and see [The Endless Labyrinth](world.md#the-endless-labyrinth).
+
+## Witches of Kalhn
+
+The people of the island town: traders, teachers, pupils and children. They let a blow pass, but not a killing or forbidden magic cast before their eyes, and they never use forbidden magic themselves. See [Kalhn](kalhn.md#the-people).
 
 ## Brushbuddy
 

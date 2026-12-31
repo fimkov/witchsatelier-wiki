@@ -1,5 +1,9 @@
 # The world
 
+## Kalhn
+
+The island town of the witches, in the sea of the overworld, with its market, its ferry and the Starry Sword. It has [a page of its own](kalhn.md).
+
 ## The Passage Stars
 
 About once every 24 days, on the first clear night it is due, the **Passage Stars** cross the overworld sky: a meteor shower of a few minutes, running down to the horizon. Anyone under the open sky while they fall has seen them. The first shower comes somewhere between the sixth and the twelfth day of a world.
@@ -16,13 +20,13 @@ A stone city under a sky of rock, in a dimension of its own. No portal leads the
 
 <div class="card-media wide"><img src="../assets/screens/labyrinth.jpg" alt="The roofs of a grey stone city, with giant pillars rising into the mist"></div>
 
-- **The way in.** Once you have the Stranger's book, some evening he may turn up near your home or a village, and run. Run after him.
+- **The way in.** Once you have the Stranger's book, he may stand at the corner of an alley in [Kalhn](kalhn.md#the-strangers-alley), look at you, and run. Run after him into the mist.
 - **The way out.** Nobody will tell you how to leave. There is more than one way, and it need not be a fight. Something large lives there, and it notices at once whoever takes to the air.
 - **If you fall.** You come to in the city, not at home, and what you dropped waits where you fell. After three deaths a bank of mist that leads home gathers near you.
 - **Windowways** do not lead into the labyrinth or out of it.
 - What you build or store in the city is gone when the labyrinth ends.
 
-Servers can set how often the Stranger runs, how many deaths open the way home, how hard the thing in there hits and whether it breaks blocks, or turn the labyrinth off.
+Servers can set how often the Stranger turns up in Kalhn, how many deaths open the way home, how hard the thing in there hits and whether it breaks blocks, or turn the labyrinth off.
 
 ## Advancements
 

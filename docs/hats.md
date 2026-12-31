@@ -10,7 +10,7 @@ Witch's hats are armour for the head slot. They protect about like leather and l
 
 ## The pointed hats
 
-The Apprentice's Hat and the Witch's Hat are made after the anime: narrow cones with a white cuff and a tassel. The apprentice's is cyan, the witch's light gray. Putting one on earns the advancements *Apprentice* and *A Real Witch*.
+The Apprentice's Hat and the Witch's Hat are made after the anime: narrow cones with a white cuff and a tassel. The apprentice's is cyan, the witch's light gray. Putting one on earns the advancements *Apprentice* and *A Real Witch*. Nobody boards [the ferry to Kalhn](kalhn.md#the-ferry) without one of the two, and the hatters there sell both.
 
 Worn hats move. They sway as you walk, jump and land, and lean with the wind (with Living Wind installed, with its wind).
 
