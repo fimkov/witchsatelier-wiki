@@ -37,7 +37,7 @@ In a brewing stand, a twig in a water bottle gives **Woodcruor**, and woodcruor 
 
 Hold the pen in one hand and the inkwell in the other (or use the pen on a placed inkwell to dip it). Hold Use on a
 surface and move your view: the pen follows where you look. Only a [rag](inks-and-tools.md#rag) rubs ink out of the world;
-on a page, drag with the right mouse button.
+on a page, drag with the right mouse button. If your hand shakes, [stencils](inks-and-tools.md#stencils) keep the pen in line.
 
 A glyph has three parts:
 

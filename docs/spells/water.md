@@ -1,6 +1,6 @@
 # Water
 
-Spells of the Water sigil. Water washes away any ink that is not waterproof, including other glyphs.
+Spells of the Water sigil. Water washes away any ink that is not waterproof, including other glyphs. The greatest of them, the [Water Dragon](nested.md#water-dragon), is a nested glyph.
 
 ## Spilling Water
 

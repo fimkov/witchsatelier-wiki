@@ -12,6 +12,7 @@ Options, Controls, Key Binds, *Witch's Atelier*. Everything else uses the game's
 | Set the brush width | Mouse wheel, in a drawing screen or on blocks |
 | Rub out with an empty hand | ++shift++ and the mouse wheel size the eraser |
 | Stamp a glyph (creative) | The **Glyphs** tab of a drawing screen, or ++g++ with a pen on blocks; the wheel sizes it, ++ctrl++ and the wheel turn it, a wheel click leaves its ring open |
+| Draw with a [stencil](inks-and-tools.md#stencils) | Stencil in one hand, pen in the other: the wheel sizes it, ++ctrl++ and the wheel turn it, ++shift++ presses it down or lifts it off |
 | Wipe ink away | Hold Use with a rag on a surface and move your view over the lines. Only a rag rubs ink out of the world |
 | Draw a perfect ring | Go round twice in the air without lifting the pen; the third time round lays it down (after reading *Notes on the Imagined Ring*) |
 | Draw on a page | Hold paper or a palm quire with a pen anywhere in your inventory, Use in the air |
@@ -98,4 +99,4 @@ Open them from the mod list: **Mods**, **Witch's Atelier**, **Config**. Every se
 | Speech in Kalhn | What the people of [Kalhn](kalhn.md) say, written at the bottom of the screen. |
 | Keep Shaders Loaded For Windowways | A shader pack stays loaded for both dimensions a Windowway joins, so stepping through does not freeze the game. Uses more video memory. |
 
-**World Settings** belong to the world or server. In singleplayer you can change them here; on a server they are in `witchsatelier-server.toml` and only an operator can change them. Among them: the size of Petrification, ink wear and washing, flight speed, how high a Rising Water spout from the hand can carry you, the Pact's hunts, the Stranger's visits, the labyrinth and what lives in it, whether Kalhn appears, Brushbuddies, the largest Tetia's Cloud, combat glyphs resting, the Tidal Ring's flood and the Vapor Bubble.
+**World Settings** belong to the world or server. In singleplayer you can change them here; on a server they are in `witchsatelier-server.toml` and only an operator can change them. Among them: the size of Petrification, ink wear and washing, flight speed, how high a Rising Water spout from the hand can carry you, the Pact's hunts, the Stranger's visits, the labyrinth and what lives in it, whether Kalhn appears, Brushbuddies, the largest Tetia's Cloud, how hard the Water Dragon hits and whether it ends the rain, combat glyphs resting, the Tidal Ring's flood and the Vapor Bubble.

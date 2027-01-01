@@ -18,7 +18,7 @@ Kalhn lies in open sea with a shore to the south of it, well away from the world
 
 The ferry goes between the pier on the shore and the landing before the gate. Step aboard, and it casts off.
 
-- **You need a pointed hat.** Wear the [Apprentice's or the Witch's Pointed Hat](hats.md#the-pointed-hats). Without one you are turned away, and so you are in a Brimhat's Hat or in Iguin's One-Eyed Hat.
+- **You need a pointed hat.** Wear the [Apprentice's or the Witch's Pointed Hat](hats.md#the-pointed-hats), or one you have sewn at a [Tailor's Table](hats.md#the-tailors-table). Without one you are turned away, and so you are in a Brimhat's Hat or in Iguin's One-Eyed Hat.
 - **The bell.** If the ferry is on the other side, ring the bell on the pier and it comes over.
 - **The way back** is free to everybody, hat or not.
 
@@ -28,7 +28,7 @@ The ferry goes between the pier on the shore and the landing before the gate. St
 
 More than 170 witches live in Kalhn, grown-ups and children, each with a face, a home and a bed. They keep to the hours of the day: they open their stalls in the morning, stroll, sweep, light the lamps in the evening and go home to sleep. Pupils learn at their teacher's table and draw in round notebooks, and after lessons the children play ball, skipping rope, ring, tag and hide and seek.
 
-They talk to you and to one another, in subtitles at the bottom of the screen. **Speech in Kalhn** in the [client settings](controls.md#settings) turns these off.
+They talk with their hands, greet one another with a bow or a handshake, warm their palms, drink their tea and call out their wares. What they say to you and to one another is written in subtitles at the bottom of the screen. **Speech in Kalhn** in the [client settings](controls.md#settings) turns these off.
 
 ## What is sold
 
@@ -42,7 +42,7 @@ Some traders stand at the market, others keep shop at home, all of them by day. 
 | --- | --- | --- |
 | **Paper, pens and books** | Ink Pen (3), Palm Quire (4), 4 Drawing Sheets (1), Witch's Grimoire (9), A Witch's Primer (6), the old book of the day (14) | 24 paper |
 | **Inks** | Conjuring Ink (2), Waterproof Ink (4), Lasting Ink (5), Invisible Ink (6), Inkwell (3), empty Ink Vial (2) | 6 woodcruor |
-| **Hats** | Apprentice's Pointed Hat (8), Witch's Pointed Hat (14), leather boots (4), 2 blue or white wool (1), 6 string (1) | 6 leather |
+| **Hats** | Apprentice's Pointed Hat (8), Witch's Pointed Hat (14), the [tailored](hats.md#the-tailors-table) hat (10) or cloak (14) of the day, leather boots (4), 2 blue or white wool (1), 6 string (1) | 6 leather |
 | **Bakery** | 4 bread (1), 10 cookies (1), 3 pumpkin pies (1), 5 apples (1), 2 honey bottles (2), cake (3) | 20 wheat |
 | **Herbs** | Silverwood Sapling (6), 3 woodcruor (2), 8 sweet berries (1), 5 glow berries (1), 4 red mushrooms (1), 3 blue orchids (1) | 16 bone meal |
 | **Contraptions** | Snugstone (10), Vapor Bubble (14), a pair of Light Tracer Bangles (18), 4 Glowstone Paths (3), Guidance Orb (24), Washing Barrel (16) | 8 amethyst shards |

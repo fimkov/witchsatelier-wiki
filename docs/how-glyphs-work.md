@@ -19,7 +19,7 @@ The symbols themselves are on [Sigils and signs](sigils-and-signs.md); every kno
 | **Striking out** | A straight line struck right through a sign switches it off, as if it were never drawn. A page that cannot be rubbed out can still be mended this way. |
 | **Counting** | Some signs count: each Bolt is one shot, each Bird is one bird. |
 | **Volleys** | A Convergence sign beside the Bolts draws the volley together: half the shots, each half again as heavy and reaching farther. Stone Spear, Flare Shot and Hurling Gale are drawn this way. |
-| **Pictures** | A picture sign calls up the thing it shows, made of the element: a Horse over Water is a horse of water. |
+| **Pictures** | A picture sign calls up the thing it shows, made of the element: a Horse over Water is a horse of water, and Fire, Wind, Earth and Light have horses of their own. |
 | **Sign size** | Signs drawn big beside their ring make the spell stronger, small ones weaker: up to about a third either way. |
 | **Lean** | A sign drawn longer on one side pulls the spell that way. |
 | **Mixing** | Two kinds of shaping in one ring work side by side, if each is drawn at least twice. A single stray sign does nothing. |
@@ -257,9 +257,13 @@ A glyph can be drawn on the helmet, chestplate, leggings or blade you wear and h
 With **Create Aeronautics** (through Sable) installed, ships feel magic like everything else. A levitation glyph
 under a ship lifts it off the ground and holds it up; reversed, it lets the ship sink gently. Wind spells push it. Glyphs on a ship act where the ship is.
 
-Ink stays on its blocks when they are built into a ship, and when they come off it again: the glyph turns with them, and a lit one keeps burning. A glyph only partly on the moving blocks is cut at their edge. An open Windowway shuts when its wall moves and opens again on land. On moving Create contraptions glyphs sleep until it stops.
+Ink stays on its blocks when they are built into a ship, and when they come off it again: the glyph turns with them, and a lit one keeps burning. A glyph only partly on the moving blocks is cut at their edge. On moving Create contraptions glyphs sleep until it stops.
 
 <div class="card-media"><video autoplay muted loop playsinline preload="metadata" poster="../assets/clips/aeronautics_lift.jpg"><source src="../assets/clips/aeronautics_lift.webm" type="video/webm"></video><video autoplay muted loop playsinline preload="metadata" poster="../assets/clips/flying_ship.jpg"><source src="../assets/clips/flying_ship.webm" type="video/webm"></video></div>
+
+A **Windowway** aboard stays open while the ship is under way. It shows the deck from the land and the land from the deck, and you can walk through it both ways. Only as its wall becomes part of a ship does the view go dark for a moment.
+
+<div class="card-media wide"><video autoplay muted loop playsinline preload="metadata" poster="../assets/clips/ship_window.jpg"><source src="../assets/clips/ship_window.webm" type="video/webm"></video></div>
 
 Draw the flight glyph on a ship's underside and stand on its deck, and the ship goes where you look. Crouch and it
 hangs still in the air.

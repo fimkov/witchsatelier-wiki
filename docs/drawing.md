@@ -11,6 +11,8 @@ A drawing screen shows the thing you draw on, held close in your own arms, with 
 - The pen stays in your hand while you draw, reaching to where it draws.
 - A [Glyph Plate](inks-and-tools.md#glyph-plate) a player sets down starts switched off.
 
+If a sigil or a sign will not come out right, draw it through a [stencil](inks-and-tools.md#stencils).
+
 ## Creative glyph stamp
 
 In creative, every drawing screen has a **Glyphs** tab listing every grimoire glyph and the forbidden library. Pick one and stamp a perfect copy: the mouse wheel sizes it and ++ctrl++ with the wheel turns it. With a pen in hand, ++g++ does the same on blocks. A wheel click (or the button beside the tab) switches between a closed glyph and one with its ring left open, for you to close yourself. A bar at the bottom of the screen shows the glyph and its keys. Survival players cannot stamp.
